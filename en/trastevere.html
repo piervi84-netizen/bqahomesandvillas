@@ -30,6 +30,7 @@
 {
   "@context": "https://schema.org",
   "@type": "LodgingBusiness",
+  "parentOrganization": { "@id": "https://bqahomesandvillas.com/#org" },
   "@id": "https://bqahomesandvillas.com/en/trastevere.html#lodging",
   "petsAllowed": false,
   "name": "BQA San Crisogono Apartments Rome-Trastevere",
@@ -50,14 +51,8 @@
     "latitude": 41.8880726,
     "longitude": 12.4743106
   },
-  "hasMap": "https://www.google.com/maps/place/BQA+San+Crisogono+Apartments+Rome-Trastevere/@41.8880726,12.4717357,17z/data=!4m11!3m10!1s0x132f6107975628ed:0x79af854c231a8281!5m4!1s2026-08-06!2i3!4m1!1i2!8m2!3d41.8880726!4d12.4743106!16s%2Fg%2F11y474mmqk",
+  "hasMap": "https://maps.google.com/?cid=8768373561566593665",
   "inLanguage": "en",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.84",
-    "reviewCount": "32",
-    "bestRating": "5"
-  },
   "amenityFeature": [
     { "@type": "LocationFeatureSpecification", "name": "WiFi", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Air conditioning", "value": true },
@@ -81,6 +76,16 @@
     { "@type": "Question", "name": "How does check-in work?", "acceptedAnswer": { "@type": "Answer", "text": "Check-in is self-service: you receive clear instructions before arrival. You're not on your own: we are reachable remotely for anything you need." } },
     { "@type": "Question", "name": "How many guests can the apartment sleep?", "acceptedAnswer": { "@type": "Answer", "text": "The 80 sqm apartment has a separate bedroom and living room: it is ideal for 2-3 guests and can host up to 4." } },
     { "@type": "Question", "name": "How do I book directly?", "acceptedAnswer": { "@type": "Answer", "text": "Message us on WhatsApp or by email with your dates and number of guests: we reply personally and guide you through the booking." } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "BQA Homes and Villas", "item": "https://bqahomesandvillas.com/en/" },
+    { "@type": "ListItem", "position": 2, "name": "BQA San Crisogono Apartments Rome-Trastevere", "item": "https://bqahomesandvillas.com/en/trastevere.html" }
   ]
 }
 </script>
@@ -163,16 +168,18 @@
     <ul class="points">
       <li>In the heart of Trastevere but on a quiet street, away from the crowds</li>
       <li>Close to Piazza di Santa Maria in Trastevere, the heart of the neighborhood</li>
-      <li>On foot in 15-25 minutes: Campo de' Fiori, Piazza Navona, Pantheon, Imperial Forums</li>
-      <li>Trevi Fountain and Colosseum about 2 km away (30-35 minutes on foot)</li>
+      <li>Within walking distance: Campo de' Fiori, Piazza Navona, Pantheon, Imperial Forums</li>
+      <li>Trevi Fountain and Colosseum within a pleasant walk</li>
       <li>Roman trattorias practically downstairs</li>
-      <li>Circo Massimo metro station 1.6 km away</li>
+      <li>Circo Massimo metro station (Line B) for the rest of the city</li>
       <li>In the morning you may hear the bells of the Basilica of Santa Cecilia</li>
+      <li>Trip ideas: <a href="/en/weekend-coppia-trastevere.html">a couple's weekend</a> and <a href="/en/trastevere-con-bambini.html">Trastevere with kids</a></li>
+      <li>Concerts at the Circus Maximus within walking distance (<a href="/en/concerti-circo-massimo.html">concert and event guide</a>)</li>
     </ul>
 
     <div class="map-card">
       <iframe src="https://www.google.com/maps?q=41.8880726,12.4743106&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map BQA San Crisogono Apartments Rome-Trastevere"></iframe>
-      <a class="map-btn" href="https://www.google.com/maps/place/BQA+San+Crisogono+Apartments+Rome-Trastevere/@41.8880726,12.4717357,17z/data=!4m11!3m10!1s0x132f6107975628ed:0x79af854c231a8281!5m4!1s2026-08-06!2i3!4m1!1i2!8m2!3d41.8880726!4d12.4743106!16s%2Fg%2F11y474mmqk?authuser=1&amp;entry=ttu&amp;g_ep=EgoyMDI2MDcyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">View on map</a>
+      <a class="map-btn" href="https://maps.google.com/?cid=8768373561566593665" target="_blank" rel="noopener">View on map</a>
     </div>
 
     <div class="avail-card">
@@ -271,7 +278,7 @@
   <div class="why-grid">
     <div class="why-card">
       <div class="why-icon" aria-hidden="true">🏷️</div>
-      <p>Book directly with the host, no fees</p>
+      <p>Book directly with the host, no commission</p>
     </div>
     <div class="why-card">
       <div class="why-icon" aria-hidden="true">💬</div>
@@ -343,7 +350,7 @@
 
 <section class="section">
   <div class="book-card">
-    <div class="mono">Book directly, no fees</div>
+    <div class="mono">Book directly, no commission</div>
     <h2>Book BQA San Crisogono Apartments Rome-Trastevere</h2>
     <p>Enter your dates and number of guests: we'll open WhatsApp with a ready-to-send message.</p>
 
@@ -358,17 +365,16 @@
       </div>
       <div class="avail-form-row avail-form-row-guests">
         <label for="wa-guests">Guests</label>
-        <input type="number" id="wa-guests" name="guests" min="1" max="6" value="2">
+        <input type="number" id="wa-guests" name="guests" min="1" max="4" value="2">
       </div>
       <p class="avail-form-error" id="wa-form-error" hidden>Checkout date must be after the check-in date.</p>
       <button type="submit" class="btn btn-primary">Check Availability</button>
     </form>
 
     <div class="book-secondary-ctas">
-      <a class="btn btn-outline" href="https://www.booking.com/hotel/it/bqa-boutique-apartment-in-trastevere.html" target="_blank" rel="noopener">Book on Booking.com</a>
-      <a class="btn btn-outline" href="https://www.airbnb.it/h/bqa-san-crisogono-trastevere-roma" target="_blank" rel="noopener">Book on Airbnb</a>
       <a class="btn btn-outline" href="mailto:bqaboutiquehomesandvillas@gmail.com?subject=Availability%20request%20-%20BQA%20San%20Crisogono%20Apartments%20Rome-Trastevere">Send an email</a>
     </div>
+    <p style="margin-top:12px;font-size:.9em;">Prefer a platform? We are also on <a href="https://www.booking.com/hotel/it/bqa-boutique-apartment-in-trastevere.html" target="_blank" rel="noopener">Booking.com</a> and <a href="https://www.airbnb.it/h/bqa-san-crisogono-trastevere-roma" target="_blank" rel="noopener">Airbnb</a>.</p>
 
     <div class="mono" style="margin-top:18px;">Accepted payment methods</div>
     <div class="pay-badges">
@@ -424,7 +430,8 @@
   <p><a href="mailto:bqaboutiquehomesandvillas@gmail.com">bqaboutiquehomesandvillas@gmail.com</a> · +39 389 257 0302</p>
   <p><a href="https://www.instagram.com/bqahomesandvillas/" target="_blank" rel="noopener noreferrer" aria-label="Instagram BQA Homes and Villas">Instagram</a></p>
   <p><a href="https://www.facebook.com/people/BQA-Homes-and-Villas/61596597166820/" target="_blank" rel="noopener noreferrer" aria-label="Facebook BQA Homes and Villas">Facebook</a></p>
-  <p><a href="/en/privacy.html">Privacy &amp; cookies</a></p>
+  <p>Guides: <a href="/en/weekend-coppia-trastevere.html">Couple's weekend in Trastevere</a> · <a href="/en/trastevere-con-bambini.html">Trastevere with kids</a> · <a href="/en/concerti-stadio-olimpico-auditorium.html">Concerts in Flaminio</a> · <a href="/en/concerti-circo-massimo.html">Concerts at Circus Maximus</a></p>
+  <p><a href="/en/privacy.html">Privacy &amp; cookies</a> · <a href="#" data-cookie-prefs>Cookie preferences</a></p>
 </footer>
 
 <script src="/i18n.js"></script>
@@ -592,6 +599,7 @@
     if (checkin.value) msg += " Check-in: " + checkin.value + ".";
     if (checkout.value) msg += " Check-out: " + checkout.value + ".";
     if (guests.value) msg += " Guests: " + guests.value + ".";
+    if (window.gtag) gtag("event", "whatsapp_click", { source: "form", page_path: location.pathname });
     window.open("https://wa.me/393892570302?text=" + encodeURIComponent(msg), "_blank", "noopener");
   });
 })();
