@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bqahomesandvillas.com/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/" />
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/en/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/" />
@@ -21,7 +21,7 @@
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/trastevere.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/trastevere.html" />
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/en/trastevere.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/trastevere.html" />
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/flaminio.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/flaminio.html" />
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/en/flaminio.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/flaminio.html" />
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/masseriola.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/masseriola.html" />
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/en/masseriola.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/masseriola.html" />
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/faq.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/faq.html" />
@@ -84,7 +84,7 @@
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/en/faq.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/faq.html" />
@@ -93,10 +93,72 @@
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/privacy.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/privacy.html" />
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/en/privacy.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/privacy.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/weekend-coppia-trastevere.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/weekend-coppia-trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/weekend-coppia-trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/weekend-coppia-trastevere.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/en/weekend-coppia-trastevere.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/weekend-coppia-trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/weekend-coppia-trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/weekend-coppia-trastevere.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/trastevere-con-bambini.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/trastevere-con-bambini.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/trastevere-con-bambini.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/trastevere-con-bambini.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/en/trastevere-con-bambini.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/trastevere-con-bambini.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/trastevere-con-bambini.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/trastevere-con-bambini.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/concerti-stadio-olimpico-auditorium.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/concerti-stadio-olimpico-auditorium.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/concerti-stadio-olimpico-auditorium.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/concerti-stadio-olimpico-auditorium.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/en/concerti-stadio-olimpico-auditorium.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/concerti-stadio-olimpico-auditorium.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/concerti-stadio-olimpico-auditorium.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/concerti-stadio-olimpico-auditorium.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/concerti-circo-massimo.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/concerti-circo-massimo.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/concerti-circo-massimo.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/concerti-circo-massimo.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/en/concerti-circo-massimo.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/concerti-circo-massimo.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/concerti-circo-massimo.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/concerti-circo-massimo.html" />
   </url>
 </urlset>

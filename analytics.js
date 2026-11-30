@@ -43,7 +43,7 @@
     }, true);
   }
 
-  function banner() {
+  function banner(onChoice) {
     var d = document.createElement('div');
     d.setAttribute('role', 'dialog');
     d.setAttribute('aria-label', 'Cookie');
@@ -55,13 +55,37 @@
       set(c === 'yes' ? 'granted' : 'denied');
       d.parentNode.removeChild(d);
       if (c === 'yes') loadGA();
+      if (onChoice) onChoice(c);
     });
     document.body.appendChild(d);
   }
 
+  /* Revoca: cancella i cookie _ga* su tutti i domini possibili */
+  function clearGACookies() {
+    var host = location.hostname, domains = ['', host, '.' + host, '.' + host.replace(/^www\./, '')];
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (/^_ga/.test(name)) domains.forEach(function (d) {
+        document.cookie = name + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
+      });
+    });
+  }
+
+  /* Link "Preferenze cookie" (attributo data-cookie-prefs): riapre il banner */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('[data-cookie-prefs]') : null;
+    if (!a) return;
+    e.preventDefault();
+    var old = document.querySelector('div[role="dialog"][aria-label="Cookie"]');
+    if (old) old.parentNode.removeChild(old);
+    banner(function (choice) {
+      if (choice === 'no' && loaded) { clearGACookies(); location.reload(); }
+    });
+  });
+
   var v = get();
   if (v === 'granted') loadGA();
   else if (v !== 'denied') {
-    if (document.body) banner(); else document.addEventListener('DOMContentLoaded', banner);
+    if (document.body) banner(); else document.addEventListener('DOMContentLoaded', function () { banner(); });
   }
 })();
