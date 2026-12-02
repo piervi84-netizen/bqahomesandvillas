@@ -3,10 +3,14 @@
 (function () {
   var GA_ID = 'G-D3TKN8B7RF';
   var KEY = 'bqa_consent';
-  var isEN = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
-  var T = isEN
-    ? { text: 'We use analytics cookies (Google Analytics) to understand how the site is used and improve it. You can accept or decline. <a href="/en/privacy.html" style="color:inherit;text-decoration:underline">Privacy</a>', yes: 'Accept', no: 'Decline' }
-    : { text: 'Usiamo cookie di analisi (Google Analytics) per capire come viene usato il sito e migliorarlo. Puoi accettare o rifiutare. <a href="/privacy.html" style="color:inherit;text-decoration:underline">Privacy</a>', yes: 'Accetta', no: 'Rifiuta' };
+  var LANG = (document.documentElement.lang || '').toLowerCase().slice(0, 2);
+  var STR = {
+    en: { text: 'We use analytics cookies (Google Analytics) to understand how the site is used and improve it. You can accept or decline. <a href="/en/privacy.html" style="color:inherit;text-decoration:underline">Privacy</a>', yes: 'Accept', no: 'Decline' },
+    fr: { text: 'Nous utilisons des cookies d\'analyse (Google Analytics) pour comprendre l\'utilisation du site et l\'améliorer. Vous pouvez accepter ou refuser. <a href="/en/privacy.html" style="color:inherit;text-decoration:underline">Confidentialité (en anglais)</a>', yes: 'Accepter', no: 'Refuser' },
+    de: { text: 'Wir verwenden Analyse-Cookies (Google Analytics), um zu verstehen, wie die Website genutzt wird, und sie zu verbessern. Sie können akzeptieren oder ablehnen. <a href="/en/privacy.html" style="color:inherit;text-decoration:underline">Datenschutz (auf Englisch)</a>', yes: 'Akzeptieren', no: 'Ablehnen' },
+    it: { text: 'Usiamo cookie di analisi (Google Analytics) per capire come viene usato il sito e migliorarlo. Puoi accettare o rifiutare. <a href="/privacy.html" style="color:inherit;text-decoration:underline">Privacy</a>', yes: 'Accetta', no: 'Rifiuta' }
+  };
+  var T = STR[LANG] || STR.it;
 
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }

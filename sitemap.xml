@@ -3,56 +3,134 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bqahomesandvillas.com/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/" />
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/en/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/fr/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/de/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/" />
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/trastevere.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/trastevere.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/trastevere.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/trastevere.html" />
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/en/trastevere.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/trastevere.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/trastevere.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/fr/trastevere.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/trastevere.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/de/trastevere.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/trastevere.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/trastevere.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/trastevere.html" />
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/flaminio.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/flaminio.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/flaminio.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/flaminio.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/flaminio.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/flaminio.html" />
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/en/flaminio.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/flaminio.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/flaminio.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/flaminio.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/flaminio.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/flaminio.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/fr/flaminio.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/flaminio.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/flaminio.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/flaminio.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/flaminio.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/flaminio.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/de/flaminio.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/flaminio.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/flaminio.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/flaminio.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/flaminio.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/flaminio.html" />
   </url>
   <url>
@@ -75,20 +153,46 @@
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/faq.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/faq.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/faq.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/faq.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/faq.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/faq.html" />
   </url>
   <url>
     <loc>https://bqahomesandvillas.com/en/faq.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/faq.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/faq.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/faq.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/faq.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/faq.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/fr/faq.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/faq.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/faq.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/faq.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/faq.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/faq.html" />
+  </url>
+  <url>
+    <loc>https://bqahomesandvillas.com/de/faq.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bqahomesandvillas.com/faq.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bqahomesandvillas.com/en/faq.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bqahomesandvillas.com/fr/faq.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bqahomesandvillas.com/de/faq.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bqahomesandvillas.com/faq.html" />
   </url>
   <url>
