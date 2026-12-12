@@ -481,3 +481,6 @@ footer .footer-logo{ height:36px; width:auto; margin:0 auto 14px; border-radius:
   }
   .mobile-book-cta.hide-at-footer{ transform:translateY(120%); opacity:0; pointer-events:none; }
 }
+
+/* Blocco "In breve" nelle pagine struttura */
+.hero--plain p.lede.in-breve{ font-size:.98rem; margin-top:12px; padding:12px 14px; border-left:3px solid var(--line, #ddd); background:rgba(0,0,0,.03); }

@@ -1,6 +1,6 @@
 # BQA Homes and Villas
 
-> BQA Homes and Villas is an independent collection of holiday homes in Italy: two properties in Rome (Trastevere and Flaminio) and a countryside trullo with a private pool in Puglia (Castellana Grotte, Valle d'Itria). Guests can book directly with the host by WhatsApp or email. The website is available in Italian and English.
+> BQA Homes and Villas is an independent collection of holiday homes in Italy: two properties in Rome (Trastevere and Flaminio) and a countryside trullo with a private pool in Puglia (Castellana Grotte, Valle d'Itria). Guests can book directly with the host by WhatsApp or email. The website is available in Italian, English, French and German.
 
 ## Properties
 
@@ -10,10 +10,11 @@
 
 ## Key facts
 
-- Independent host (Guido), not affiliated with Marriott Bonvoy "Homes & Villas by Marriott International" or any hotel chain.
+- Independent host (Guido), not affiliated with Marriott Bonvoy "Homes & Villas by Marriott International", with any hotel chain, or with other operators using the name "BQA" (for example in Budapest).
+- No breakfast and no airport shuttle at any property. BQA Fracassini Rooms Rome-Flaminio is a set of private rooms with private bathroom and private-use kitchen, not a B&B, and has no star rating.
 - Direct booking: contact the host by WhatsApp or email; the properties are also listed on Airbnb and Booking.com.
 - Self check-in at all properties; the host is reachable remotely.
-- Languages: Italian and English.
+- Website languages: Italian, English, French and German.
 
 ## Guest information
 
@@ -35,3 +36,4 @@
 - Email: bqaboutiquehomesandvillas@gmail.com
 - Phone and WhatsApp: +39 389 257 0302
 - Instagram: https://www.instagram.com/bqahomesandvillas/
+- Tripadvisor: https://www.tripadvisor.it/Hotel_Review-g187791-d34851272-Reviews-Rome_Lazio.html (Trastevere), https://www.tripadvisor.it/Hotel_Review-g187791-d34600918-Reviews-BQA_Fracassini_Rooms-Rome_Lazio.html (Flaminio)
