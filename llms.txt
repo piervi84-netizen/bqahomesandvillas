@@ -1,6 +1,6 @@
-# BQA Homes and Villas
+# BQA homesandvillas
 
-> BQA Homes and Villas is an independent collection of holiday homes in Italy: two properties in Rome (Trastevere and Flaminio) and a countryside trullo with a private pool in Puglia (Castellana Grotte, Valle d'Itria). Guests can book directly with the host by WhatsApp or email. The website is available in Italian, English, French and German.
+> BQA homesandvillas is an independent collection of holiday homes in Italy: two properties in Rome (Trastevere and Flaminio) and a countryside trullo with a private pool in Puglia (Castellana Grotte, Valle d'Itria). Guests can book directly with the host by WhatsApp or email. The website is available in Italian, English, French and German.
 
 ## Properties
 

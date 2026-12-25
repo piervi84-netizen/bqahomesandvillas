@@ -1,4 +1,4 @@
-/* GA4 con consenso cookie — BQA Homes and Villas
+/* GA4 con consenso cookie — BQA homesandvillas
    Nessun cookie/tracciamento prima del consenso. Scelta salvata in localStorage. */
 (function () {
   var GA_ID = 'G-D3TKN8B7RF';
