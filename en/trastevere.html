@@ -100,7 +100,8 @@
 <header class="site-header">
   <nav class="nav">
     <a href="/en/" class="brand">BQA <span>Homes</span> and Villas</a>
-    <div class="nav-right">
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu and languages"><span>EN</span><span class="nav-toggle-icon" aria-hidden="true"></span></button>
+    <div class="nav-right" id="nav-menu">
       <ul class="nav-links">
         <li><a href="/en/#strutture">Stays</a></li>
         <li><a href="/en/#chi-siamo">About Us</a></li>
@@ -117,24 +118,46 @@
   </nav>
 </header>
 
-<section class="hero hero--plain" style="padding-bottom:0;">
-  <div class="mono">Trastevere · Rome</div>
-  <h1>BQA San Crisogono Apartments Rome-Trastevere</h1>
-  <p class="lede">Looking for an apartment in Trastevere for your stay in Rome? Historic 80 sqm apartment on the second floor of a period building, in the heart of Trastevere but on a quiet street, away from the crowds: 19th-century terracotta floors, exposed beams and every modern comfort, with Roman trattorias practically downstairs.</p>
+<section class="top-casa">
+  <div class="top-titolo">
+    <div class="mono">Trastevere · Rome</div>
+    <h1>BQA San Crisogono Apartments Rome-Trastevere</h1>
+  </div>
+  <div class="top-foto">
+    <img src="/images/Trastevere/salone5.webp" width="720" height="480" fetchpriority="high" alt="Living room with beamed ceiling, sofa and Smart TV">
+  </div>
+  <div class="top-azione">
+    <a class="top-voto" href="#recensioni"><span aria-hidden="true">★</span> <strong>4.84/5</strong> from 32 Airbnb reviews</a>
+    <div class="top-carosello" role="group" aria-label="Guest reviews">
+      <button type="button" class="car-freccia" data-dir="-1" aria-label="Previous review" disabled>&#8249;</button>
+      <ul class="car-lista" tabindex="0" aria-label="Reviews, scroll to read them">
+        <li role="group" aria-label="Review 1 of 4"><blockquote>“Comfortable, clean apartment with comfy beds. Excellent location too.” <cite>Cesarini, Booking.com, 10/10, October 2026 (translated from Italian)</cite></blockquote></li>
+        <li role="group" aria-label="Review 2 of 4"><blockquote>“Had everything I could need and was spotlessly clean.” <cite>Hannah, Booking.com, 10/10, September 2026</cite></blockquote></li>
+        <li role="group" aria-label="Review 3 of 4"><blockquote>“A stone's throw from Ponte Cestio and close to the best restaurants in Trastevere…” <cite>Roberto, Booking.com, 10/10, December 2025 (translated from Italian)</cite></blockquote></li>
+        <li role="group" aria-label="Review 4 of 4"><blockquote>“Great location, authentic historic Italian building, a real Italian experience.” <cite>Bradley, Booking.com, 10/10, September 2026</cite></blockquote></li>
+      </ul>
+      <button type="button" class="car-freccia" data-dir="1" aria-label="Next review">&#8250;</button>
+      <span class="sr-only" aria-live="polite"></span>
+    </div>
+    <button type="button" class="rec-apri" aria-haspopup="dialog">Read the reviews</button>
+    <a class="top-wa" href="https://wa.me/393892570302?text=Hello%2C%20I%20would%20like%20to%20check%20availability%20for%20BQA%20San%20Crisogono%20Apartments%20Rome-Trastevere" target="_blank" rel="noopener">Check availability on WhatsApp</a>
+    <ul class="top-note">
+      <li>Free cancellation up to 5 days before arrival</li>
+      <li>We reply to you ourselves, Guido and Federica</li>
+    </ul>
+  </div>
+</section>
+
+<section class="hero hero--plain top-testo">
+  <p class="lede">Historic 80 sqm apartment in Trastevere, Rome, on a quiet street: 19th-century terracotta floors, exposed beams and Roman trattorias practically downstairs.</p>
   <p class="lede in-breve"><strong>At a glance:</strong> entire 80 sqm apartment on Via di San Crisogono, Trastevere (Rome), for 2-4 guests: bedroom, living room with sofa bed, full kitchen and bathroom. Self check-in from 3:00 pm, check-out by 11:00 am. Breakfast not included, no airport shuttle, no private parking. Second floor, no elevator. Free cancellation up to 5 days before arrival (flexible rate).</p>
 </section>
 
-<section class="section">
-  <div class="photo" style="border-radius:18px; overflow:hidden;">
-    <picture>
-      <source srcset="/images/Trastevere/salone1.webp" type="image/webp">
-      <img src="/images/Trastevere/salone1.jpg" width="1920" height="1280" alt="The living room of BQA San Crisogono Apartments Rome-Trastevere">
-    </picture>
-  </div>
+<section class="section top-galleria">
   <div class="gallery-grid">
     <button type="button" class="gallery-thumb" data-lightbox-index="0"><img src="/images/Trastevere/salone2.webp" width="1301" height="1920" alt="Open-plan living room with bookcase and artwork" loading="lazy"></button>
     <button type="button" class="gallery-thumb" data-lightbox-index="1"><img src="/images/Trastevere/salone4.webp" width="1024" height="683" alt="Open-plan living room with double sofa bed and kitchenette" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="2"><img src="/images/Trastevere/salone5.webp" width="720" height="480" alt="Living room with Smart TV, dining table and beamed ceiling" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="2"><img src="/images/Trastevere/salone1.webp" width="1920" height="1280" alt="Living room with sofa, mirror and wooden doors" loading="lazy"></button>
     <button type="button" class="gallery-thumb" data-lightbox-index="3"><img src="/images/Trastevere/camera1.webp" width="576" height="768" alt="Bedroom with double bed, Smart TV and wooden chest" loading="lazy"></button>
     <button type="button" class="gallery-thumb" data-lightbox-index="4"><img src="/images/Trastevere/camera2.webp" width="1280" height="1920" alt="Bedroom with wall-mounted Smart TV and wooden chest" loading="lazy"></button>
     <button type="button" class="gallery-thumb" data-lightbox-index="5"><img src="/images/Trastevere/ufficio1.webp" width="1104" height="1920" alt="Work desk with chair" loading="lazy"></button>
@@ -193,7 +216,7 @@
     <div class="avail-card">
       <div class="avail-body">
         <div class="mono">Availability</div>
-        <p>For free dates, message us on WhatsApp: we reply personally. You can also check the listing on <a href="https://www.booking.com/hotel/it/bqa-boutique-apartment-in-trastevere.html" target="_blank" rel="noopener">Booking.com</a>.</p>
+        <p>For free dates, message us on WhatsApp: we reply personally.</p>
       </div>
       <a class="avail-btn" href="https://wa.me/393892570302?text=Hello%2C%20I%20would%20like%20to%20check%20availability%20for%20BQA%20San%20Crisogono%20Apartments%20Rome-Trastevere" target="_blank" rel="noopener">Check availability on WhatsApp</a>
     </div>
@@ -214,7 +237,7 @@
   <button type="button" class="btn btn-outline-dark" id="zona-lightbox-open" style="margin-top:18px;">See more neighborhood photos</button>
 </section>
 
-<section class="section alt reviews-section">
+<section class="section alt reviews-section" id="recensioni">
   <h2>What our guests say</h2>
   <p class="lede">Real reviews from Airbnb and Booking.com</p>
 
@@ -255,26 +278,26 @@
   <div class="reviews-grid">
     <button type="button" class="review-card" id="review-simona">
       <span class="review-quote">"The location, the cleanliness, and how practical it was."</span>
-      <span class="review-meta">Simona · Booking.com · 10/10 · July 2024</span>
+      <span class="review-meta">Simona · Booking.com · 10/10 · July 2024 · Translated from Italian</span>
       <span class="review-full" hidden>Simona stayed 2 nights with her group in July 2024 and gave the top score. She highlighted the location, the cleanliness of the apartment, and how practical it was overall, with nothing negative to report.</span>
     </button>
     <button type="button" class="review-card" id="review-roberto">
-      <span class="review-quote">"Just steps from Ponte Cestio, close to the best restaurants in Trastevere."</span>
-      <span class="review-meta">Roberto · Booking.com · 10/10 · December 2025</span>
+      <span class="review-quote">"A stone's throw from Ponte Cestio and close to the best restaurants in Trastevere…"</span>
+      <span class="review-meta">Roberto · Booking.com · 10/10 · December 2025 · Translated from Italian</span>
       <span class="review-full" hidden>Roberto, traveling solo for one night in December 2025, says he was able to visit the most beautiful parts of Rome's historic center just by walking, thanks to the property's location. He also praised the room's comfort, describing the bed as very comfortable, for an overall very positive experience.</span>
     </button>
     <button type="button" class="review-card" id="review-robyn">
-      <span class="review-quote">"Guido was super responsive. Great location to explore Trastevere and old city by foot."</span>
-      <span class="review-meta">Robyn · Airbnb · Australia · October 2024</span>
+      <span class="review-quote">"Guido was super responsive. Great location to explore Trastavere and old city by foot."</span>
+      <span class="review-meta">Robyn · Booking.com · Australia · 8/10 · October 2024</span>
       <span class="review-full" hidden>Robyn describes the apartment as full of charm and spacious, with a comfortable table for eating or working. She notes it's on the second floor with no elevator, worth knowing if traveling with heavy luggage, and that the double bed, while not huge, is comfortable. She also mentions some noise, but sees the location just off the main street as a plus.</span>
     </button>
     <button type="button" class="review-card" id="review-anton">
-      <span class="review-quote">"Wonderful apartment in the center of Rome, close to everything and well equipped."</span>
-      <span class="review-meta">Anton · Airbnb · France · Translated from French</span>
+      <span class="review-quote">"Superb apartment in the center of Rome! Close to everything and very well equipped."</span>
+      <span class="review-meta">Anton · Airbnb · France · August 2026 · Translated from French</span>
       <span class="review-full" hidden>Anton, a guest from France, describes the property as a wonderful apartment in the heart of Rome, well equipped and close to everything. He praised Guido's helpfulness, calling him very friendly and easy to reach, and recommends the property without reservation.</span>
     </button>
     <button type="button" class="review-card" id="review-rebecca">
-      <span class="review-quote">"Felt like an authentic Roman apartment."</span>
+      <span class="review-quote">"The apartment […] has all key amenities and felt like an authentic Roman apartment."</span>
       <span class="review-meta">Rebecca · Airbnb · San Francisco, California · October 2023</span>
       <span class="review-full" hidden>Rebecca, visiting from San Francisco, appreciated being close to restaurants and bars in Trastevere and recommends visiting the Chiesa di San Francesco a Ripa, just two blocks away, with an impressive Bernini sculpture. She notes most major Rome landmarks were a 15-30 minute walk away, and the proximity to the Tiber makes for pleasant evening strolls along the river. Though not huge, the apartment felt authentically Roman to her, with all the key amenities.</span>
     </button>
@@ -493,7 +516,7 @@
 </script>
 <script>
 (function(){
-  var photos = ["salone2.webp","salone4.webp","salone5.webp","camera1.webp","camera2.webp","ufficio1.webp","cucina1.webp","cucina2.webp","cucina3.webp","pranzo1.webp","pranzo2.webp","bagno1.webp","bagno2.webp","bagno3.webp","bagno4.webp","balcone1.webp","balcone2.webp"];
+  var photos = ["salone2.webp","salone4.webp","salone1.webp","camera1.webp","camera2.webp","ufficio1.webp","cucina1.webp","cucina2.webp","cucina3.webp","pranzo1.webp","pranzo2.webp","bagno1.webp","bagno2.webp","bagno3.webp","bagno4.webp","balcone1.webp","balcone2.webp"];
   var base = "/images/Trastevere/";
   var lb = document.getElementById("gallery-lightbox");
   var img = lb.querySelector(".lightbox-img");
@@ -613,6 +636,27 @@
 })();
 </script>
 
+<dialog class="rec-pannello" aria-labelledby="rec-titolo">
+  <div class="rec-testa">
+    <h2 id="rec-titolo">Guest reviews</h2>
+    <button type="button" class="rec-chiudi" aria-label="Close">&times;</button>
+  </div>
+  <div class="rec-corpo">
+    <p class="rec-voto"><strong>4.84/5</strong> from 32 Airbnb reviews · <strong>8.3/10</strong> from 65 Booking.com reviews</p>
+    <ul>
+      <li><blockquote>“Comfortable, clean apartment with comfy beds. Excellent location too.” <cite>Cesarini, Booking.com, 10/10, October 2026 (translated from Italian)</cite></blockquote></li>
+      <li><blockquote>“It's a beautiful, classic Roman apartment in a cute neighbourhood. Had everything I could need and was spotlessly clean. I loved the location (I walked literally everywhere) and appreciated having such a generous and responsive host in Guido - thank you for the kind welcome gifts :)” <cite>Hannah, Booking.com, 10/10, September 2026</cite></blockquote></li>
+      <li><blockquote>“A stone's throw from Ponte Cestio and close to the best restaurants in Trastevere, I was able to visit the most beautiful parts of the historic centre just by walking. The room was lovely with a very comfortable bed, a very positive experience!” <cite>Roberto, Booking.com, 10/10, December 2025 (translated from Italian)</cite></blockquote></li>
+      <li><blockquote>“Great location, authentic historic Italian building, a real Italian experience. Two modern tvs with Netflix, comfortable sofa and bed, full kitchen, some good books to read.” <cite>Bradley, Booking.com, 10/10, September 2026</cite></blockquote></li>
+      <li><blockquote>“Excellent location for Trastevere. Spacious, quiet and clean apartment.” <cite>Michele, Booking.com, 8/10, May 2026 (translated from Italian)</cite></blockquote></li>
+      <li><blockquote>“Charming apartment in an excellent, very quiet location in the centre of Trastevere. Everything you need is there!” <cite>Martine, Booking.com, 9/10, April 2026 (translated from German)</cite></blockquote></li>
+      <li><blockquote>“The location of this beautiful apartment was in the heart of Trastevere. Less than a 5 minute walk to a lot of amazing Roman restaurants. The cleanliness of the apartment was to an outstanding standard and I would highly recommend this apartment to anyone travelling to Rome. […] This was a 10/10 experience.” <cite>Emmett, Booking.com, 10/10, February 2026</cite></blockquote></li>
+      <li><blockquote>“I fell in love with everything, the apartment is super spacious and cosy. […] The location in Trastevere is unbeatable, one block from the start of the little cobbled streets […]. It was a wonderful stay!!” <cite>Patricia, Booking.com, 10/10, September 2025 (translated from Spanish)</cite></blockquote></li>
+    </ul>
+    <p class="rec-fonti">This is a selection. You can find them all on <a href="https://www.booking.com/hotel/it/bqa-boutique-apartment-in-trastevere.html" target="_blank" rel="noopener">Booking.com</a> and <a href="https://www.airbnb.it/h/bqa-san-crisogono-trastevere-roma" target="_blank" rel="noopener">Airbnb</a>.</p>
+  </div>
+</dialog>
+<script src="/struttura.js"></script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

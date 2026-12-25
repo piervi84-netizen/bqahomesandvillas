@@ -484,3 +484,68 @@ footer .footer-logo{ height:36px; width:auto; margin:0 auto 14px; border-radius:
 
 /* Blocco "In breve" nelle pagine struttura */
 .hero--plain p.lede.in-breve{ font-size:.98rem; margin-top:12px; padding:12px 14px; border-left:3px solid var(--line, #ddd); background:rgba(0,0,0,.03); }
+
+/* ---------- Pagina struttura: parte alta ---------- */
+.nav-toggle{ display:none; }
+.top-casa{ max-width:1100px; margin:0 auto; padding:48px 24px 0; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); column-gap:48px; grid-template-areas:"titolo foto" "azione foto"; grid-template-rows:auto 1fr; }
+.top-titolo{ grid-area:titolo; }
+.top-titolo .mono{ color:var(--ink-soft); }
+.top-titolo h1{ font-size:clamp(1.7rem, 3.6vw, 2.8rem); line-height:1.18; margin:8px 0 18px; }
+.top-foto{ grid-area:foto; border-radius:var(--radius); overflow:hidden; align-self:start; }
+.top-foto img{ width:100%; aspect-ratio:3/2; object-fit:cover; }
+.top-azione{ grid-area:azione; }
+.top-voto{ display:inline-block; text-decoration:none; padding:6px 0; }
+.top-voto span{ color:var(--terracotta); }
+.top-voto:hover{ text-decoration:underline; }
+.top-wa{ display:block; text-align:center; text-decoration:none; background:var(--olive); color:var(--bg); font-weight:600; padding:15px 18px; border-radius:999px; margin:8px 0 12px; }
+.top-wa:hover{ background:#4d5934; }
+.top-note{ list-style:none; margin:0; padding:0; font-size:.93rem; color:var(--ink-soft); }
+.top-note li{ padding:3px 0 3px 24px; position:relative; }
+.top-note li::before{ content:"✓"; position:absolute; left:2px; color:var(--olive); font-weight:600; }
+.top-testo{ padding-top:36px; }
+.top-galleria{ padding-top:28px; }
+#recensioni{ scroll-margin-top:72px; }
+@media (max-width:760px){
+  .js-nav .nav{ padding:8px 24px; gap:0 12px; }
+  .js-nav .nav-toggle{ display:inline-flex; align-items:center; gap:10px; min-height:44px; padding:0 14px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--ink); font:500 .8rem 'JetBrains Mono', monospace; cursor:pointer; }
+  .nav-toggle-icon{ width:18px; height:12px; border-top:2px solid; border-bottom:2px solid; position:relative; }
+  .nav-toggle-icon::after{ content:""; position:absolute; left:0; right:0; top:3px; border-top:2px solid; }
+  .js-nav .nav-right{ display:none; width:100%; padding:10px 0 12px; gap:14px; }
+  .js-nav.nav-open .nav-right{ display:flex; }
+  .js-nav .nav-links{ flex-wrap:wrap; gap:6px 24px; }
+  .js-nav .nav-links a{ display:inline-block; padding:10px 0; }
+  .top-casa{ display:block; padding-top:20px; }
+  .top-titolo h1{ margin:4px 0 14px; }
+  .top-azione{ padding-top:10px; }
+  .top-testo{ padding-top:24px; }
+}
+@media (max-width:389px){
+  .js-nav .nav{ padding:8px 16px; }
+  .js-nav .brand{ font-size:1.15rem; }
+}
+.top-carosello{ display:flex; align-items:center; margin:2px -12px 10px; }
+.car-freccia{ flex:none; width:44px; height:44px; border:0; background:none; color:var(--terracotta); font:400 2rem/1 'Inter', sans-serif; cursor:pointer; padding:0 0 4px; border-radius:50%; }
+@media (hover:hover){ .car-freccia:hover:not(:disabled){ background:rgba(163,64,44,.09); } }
+.car-freccia:disabled{ color:var(--ink-soft); opacity:.3; cursor:default; background:none; }
+.car-lista{ flex:1; min-width:0; display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; list-style:none; margin:0; padding:0; }
+.car-lista::-webkit-scrollbar{ display:none; }
+.car-lista li{ flex:0 0 100%; scroll-snap-align:start; scroll-snap-stop:always; display:flex; align-items:center; padding:0 4px; }
+.car-lista blockquote{ margin:0; font-size:.95rem; line-height:1.45; }
+.car-lista cite{ display:block; font-style:normal; font-size:.82rem; color:var(--ink-soft); margin-top:2px; }
+.car-lista blockquote{ cursor:pointer; }
+.rec-apri{ display:block; margin:0 auto 6px; min-height:36px; padding:4px 12px; border:0; background:none; color:var(--ink); font:500 .9rem 'Inter', sans-serif; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
+.rec-pannello{ width:min(620px, calc(100vw - 32px)); max-height:86vh; max-height:86dvh; padding:0; border:0; border-radius:var(--radius); background:var(--card); color:var(--ink); overflow:hidden; }
+.rec-pannello[open]{ display:flex; flex-direction:column; }
+.rec-pannello::backdrop{ background:rgba(30,27,22,.72); }
+.rec-testa{ display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 12px 12px 24px; border-bottom:1px solid var(--line); }
+.rec-testa h2{ font-size:1.25rem; margin:0; }
+.rec-chiudi{ width:44px; height:44px; border:0; border-radius:50%; background:var(--bg); color:var(--ink); font-size:1.5rem; line-height:1; cursor:pointer; }
+.rec-corpo{ overflow-y:auto; overscroll-behavior:contain; padding:16px 24px 24px; }
+.rec-voto{ margin:0; }
+.rec-corpo ul{ list-style:none; margin:0; padding:0; }
+.rec-corpo li{ padding:16px 0; border-bottom:1px solid var(--line); }
+.rec-corpo blockquote{ margin:0; font-size:.97rem; }
+.rec-corpo cite{ display:block; margin-top:6px; font-style:normal; font-size:.84rem; color:var(--ink-soft); }
+.rec-fonti{ margin:18px 0 0; font-size:.92rem; color:var(--ink-soft); }
+body:has(.rec-pannello[open]){ overflow:hidden; }
+.points li{ overflow-wrap:anywhere; hyphens:auto; }

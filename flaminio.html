@@ -97,7 +97,8 @@
 <header class="site-header">
   <nav class="nav">
     <a href="/" class="brand">BQA <span>Homes</span> and Villas</a>
-    <div class="nav-right">
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu e lingue"><span>IT</span><span class="nav-toggle-icon" aria-hidden="true"></span></button>
+    <div class="nav-right" id="nav-menu">
       <ul class="nav-links">
         <li><a href="/#strutture">Strutture</a></li>
         <li><a href="/#chi-siamo">Chi Siamo</a></li>
@@ -114,20 +115,44 @@
   </nav>
 </header>
 
-<section class="hero hero--plain" style="padding-bottom:0;">
-  <div class="mono">Flaminio · Roma</div>
-  <h1>BQA Fracassini Rooms Rome-Flaminio</h1>
-  <p class="lede">Cerchi una stanza vicino allo Stadio Olimpico, nel quartiere Flaminio? Camere a Flaminio, Roma: tre tipologie di camera con bagno e cucina a uso privato, vicino alla metro Flaminio (linea A) e allo Stadio Olimpico.</p>
-  <p class="lede in-breve"><strong>In breve:</strong> camere private in Via Cesare Fracassini, Flaminio (Roma), non un B&B: tre tipologie di camera, ognuna con bagno privato e cucina a uso privato. Self check-in dalle 15:00, check-out entro le 11:00. Colazione non inclusa, nessuna navetta aeroportuale, nessun parcheggio dedicato (parcheggi pubblici a pagamento vicini). Edificio con ascensore. Cancellazione gratuita fino a 5 giorni prima dell'arrivo (tariffa flessibile).</p>
-</section>
-
-<section class="section">
-  <div class="photo" style="border-radius:18px; overflow:hidden;">
+<section class="top-casa">
+  <div class="top-titolo">
+    <div class="mono">Flaminio · Roma</div>
+    <h1>BQA Fracassini Rooms Rome-Flaminio</h1>
+  </div>
+  <div class="top-foto">
     <picture>
       <source srcset="images/Flaminio/15.webp" type="image/webp">
       <img src="images/Flaminio/15.JPG" width="1895" height="2527" alt="Vista di BQA Fracassini Rooms Rome-Flaminio">
     </picture>
   </div>
+  <div class="top-azione">
+    <div class="top-carosello" role="group" aria-label="Recensioni degli ospiti">
+      <button type="button" class="car-freccia" data-dir="-1" aria-label="Recensione precedente" disabled>&#8249;</button>
+      <ul class="car-lista" tabindex="0" aria-label="Recensioni, scorri per leggerle">
+        <li role="group" aria-label="Recensione 1 di 4"><blockquote>«Ci siamo trovati benissimo. Camera pulita e confortevole, posizione perfetta per girare la città.» <cite>Andrea, Booking.com, 10/10, marzo 2025</cite></blockquote></li>
+        <li role="group" aria-label="Recensione 2 di 4"><blockquote>«Ottima posizione per assistere alla partita di rugby allo stadio Olimpico.» <cite>Lorna, Booking.com, 9/10, marzo 2025 (tradotta dall'inglese)</cite></blockquote></li>
+        <li role="group" aria-label="Recensione 3 di 4"><blockquote>«La camera era dotata di tutto il necessario e il soggiorno è stato ottimo.» <cite>Roberto, Booking.com, 10/10, novembre 2024</cite></blockquote></li>
+        <li role="group" aria-label="Recensione 4 di 4"><blockquote>«Ambiente molto pulito, materassi comodissimi, aria condizionata, condominio silenzioso.» <cite>Cristina, Booking.com, 7/10, giugno 2025</cite></blockquote></li>
+      </ul>
+      <button type="button" class="car-freccia" data-dir="1" aria-label="Recensione successiva">&#8250;</button>
+      <span class="sr-only" aria-live="polite"></span>
+    </div>
+    <button type="button" class="rec-apri" aria-haspopup="dialog">Leggi le recensioni</button>
+    <a class="top-wa" href="https://wa.me/393892570302?text=Ciao%2C%20vorrei%20verificare%20la%20disponibilit%C3%A0%20per%20BQA%20Fracassini%20Rooms%20Rome-Flaminio" target="_blank" rel="noopener">Verifica disponibilità su WhatsApp</a>
+    <ul class="top-note">
+      <li>Cancellazione gratuita fino a 5 giorni prima dell'arrivo</li>
+      <li>Ti rispondiamo noi, Guido e Federica</li>
+    </ul>
+  </div>
+</section>
+
+<section class="hero hero--plain top-testo">
+  <p class="lede">Camere a Flaminio, Roma, con bagno e cucina a uso privato, vicino alla metro Flaminio (linea A) e allo Stadio Olimpico.</p>
+  <p class="lede in-breve"><strong>In breve:</strong> camere private in Via Cesare Fracassini, Flaminio (Roma), non un B&B: tre tipologie di camera, ognuna con bagno privato e cucina a uso privato. Self check-in dalle 15:00, check-out entro le 11:00. Colazione non inclusa, nessuna navetta aeroportuale, nessun parcheggio dedicato (parcheggi pubblici a pagamento vicini). Edificio con ascensore. Cancellazione gratuita fino a 5 giorni prima dell'arrivo (tariffa flessibile).</p>
+</section>
+
+<section class="section top-galleria">
   <div class="gallery-grid">
     <button type="button" class="gallery-thumb" data-lightbox-index="0"><img src="images/Flaminio/1.webp" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
     <button type="button" class="gallery-thumb" data-lightbox-index="1"><img src="images/Flaminio/2.webp" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
@@ -175,7 +200,7 @@
     <div class="avail-card">
       <div class="avail-body">
         <div class="mono">Disponibilità</div>
-        <p>Per le date libere scrivici su WhatsApp: rispondiamo noi, di persona. In alternativa puoi controllare l'annuncio su <a href="https://www.booking.com/hotel/it/bqa-boutique-rooms-rome-flaminio.it.html" target="_blank" rel="noopener">Booking.com</a>.</p>
+        <p>Per le date libere scrivici su WhatsApp: rispondiamo noi, di persona.</p>
       </div>
       <a class="avail-btn" href="https://wa.me/393892570302?text=Ciao%2C%20vorrei%20verificare%20la%20disponibilit%C3%A0%20per%20BQA%20Fracassini%20Rooms%20Rome-Flaminio" target="_blank" rel="noopener">Verifica disponibilità su WhatsApp</a>
     </div>
@@ -200,7 +225,7 @@
   <button type="button" class="btn btn-outline-dark" id="zona-lightbox-open" style="margin-top:18px;">Vedi altre foto del quartiere</button>
 </section>
 
-<section class="section alt reviews-section">
+<section class="section alt reviews-section" id="recensioni">
   <h2>Cosa dicono i nostri ospiti</h2>
   <p class="lede">Recensioni vere da Booking.com</p>
 
@@ -245,23 +270,23 @@
       <span class="review-full" hidden>Andrea ha soggiornato una notte in coppia a marzo 2025, assegnando il punteggio massimo. Ha descritto un'esperienza molto positiva, con una camera pulita e confortevole e una posizione ideale per girare la città, apprezzando anche la semplicità del check-in.</span>
     </button>
     <button type="button" class="review-card" id="review-roberto-f">
-      <span class="review-quote">"La camera era dotata di tutto il necessario, il letto incredibilmente comodo."</span>
+      <span class="review-quote">"La camera era dotata di tutto il necessario e il soggiorno è stato ottimo."</span>
       <span class="review-meta">Roberto · Booking.com · 10/10 · Novembre 2024</span>
       <span class="review-full" hidden>Roberto, in viaggio da solo a novembre 2024, ha trovato la camera dotata di tutto il necessario, con un letto giudicato incredibilmente comodo e un arredamento nuovo e curato nei minimi dettagli. Ha apprezzato anche il bagno, spazioso e pratico, con una doccia ampia e funzionale, tanto da dichiarare di voler tornare alla prima occasione.</span>
     </button>
     <button type="button" class="review-card" id="review-stefania">
-      <span class="review-quote">"Guido mi ha rassicurata: pulizia impeccabile e posizione ideale, a soli 10 minuti da Piazza del Popolo."</span>
+      <span class="review-quote">"La camera è pulita e in condizioni perfette, proprio come descritto. La posizione è ideale, ben collegata al centro…"</span>
       <span class="review-meta">Stefania · Booking.com · 10/10 · Novembre 2024</span>
       <span class="review-full" hidden>Stefania racconta di aver avuto qualche dubbio al momento della prenotazione, trattandosi di una struttura nuova con una sola recensione precedente incentrata sulla pulizia. Ha quindi contattato Guido, il gestore, che si è mostrato molto professionale e disponibile, rassicurandola sull'attenzione riservata alla pulizia. All'arrivo ha confermato che tutto corrispondeva a quanto promesso: camera pulita e in condizioni perfette, posizione ideale e ben collegata al centro, a soli 10 minuti da Piazza del Popolo. Consiglia vivamente la struttura per il servizio, i collegamenti e la comunicazione con il gestore.</span>
     </button>
     <button type="button" class="review-card" id="review-cristina">
       <span class="review-quote">"Ambiente molto pulito, materassi comodissimi, aria condizionata, condominio silenzioso."</span>
       <span class="review-meta">Cristina · Booking.com · 7/10 · Giugno 2025</span>
-      <span class="review-full" hidden>Cristina ha soggiornato una notte in famiglia a giugno 2025, in occasione di un concerto di Einaudi all'Auditorium Parco della Musica. Ha trovato la struttura in una posizione molto comoda, a 10 minuti a piedi dal parco e 30 minuti d'autobus dalla Stazione Termini, con camera, bagno e cucina a disposizione in un appartamento d'epoca. Ha apprezzato l'ambiente molto pulito, i materassi comodissimi, l'aria condizionata e il condominio silenzioso, suggerendo solo alcuni piccoli dettagli su asciugamani e prodotti da bagno che potrebbero fare la differenza.</span>
+      <span class="review-full" hidden>Cristina ha soggiornato una notte in famiglia a giugno 2025, in occasione di un concerto di Einaudi all'Auditorium Parco della Musica. Ha trovato la struttura in una posizione molto comoda, a 10 minuti a piedi dal parco e 30 minuti d'autobus dalla Stazione Termini, con camera, bagno e cucina a disposizione in un appartamento anni 60. Ha apprezzato l'ambiente molto pulito, i materassi comodissimi, l'aria condizionata e il condominio silenzioso, suggerendo solo alcuni piccoli dettagli su asciugamani e prodotti da bagno che potrebbero fare la differenza.</span>
     </button>
     <button type="button" class="review-card" id="review-lorna">
-      <span class="review-quote">"Ottima posizione per assistere alla partita allo Stadio Olimpico."</span>
-      <span class="review-meta">Lorna · Booking.com · Regno Unito · 9/10 · Marzo 2025</span>
+      <span class="review-quote">"Ottima posizione per assistere alla partita di rugby allo stadio Olimpico."</span>
+      <span class="review-meta">Lorna · Booking.com · Regno Unito · 9/10 · Marzo 2025 · Tradotta dall'inglese</span>
       <span class="review-full" hidden>Lorna, ospite dal Regno Unito, ha soggiornato 2 notti in famiglia a marzo 2025 per assistere a una partita di rugby allo Stadio Olimpico. Ha apprezzato la buona posizione e i servizi ben forniti, in un appartamento pulito con camera da letto, bagno e cucina.</span>
     </button>
   </div>
@@ -343,6 +368,7 @@
     <p>Scrivici su WhatsApp o via email indicando date e tipologia di camera che preferisci: ti confermiamo la disponibilità e i dettagli per il pagamento.</p>
     <a class="btn btn-primary" href="https://wa.me/393892570302?text=Ciao%2C%20vorrei%20informazioni%20su%20BQA%20Fracassini%20Rooms%20Rome-Flaminio" target="_blank" rel="noopener">Scrivi su WhatsApp</a>
     <a class="btn btn-outline" href="mailto:bqaboutiquehomesandvillas@gmail.com?subject=Richiesta%20disponibilit%C3%A0%20-%20BQA%20Fracassini%20Rooms%20Rome-Flaminio">Scrivi una email</a>
+    <p style="margin-top:12px;font-size:.9em;">Preferisci una piattaforma? Siamo anche su <a href="https://www.booking.com/hotel/it/bqa-boutique-rooms-rome-flaminio.it.html" target="_blank" rel="noopener">Booking.com</a> e <a href="https://www.airbnb.it/rooms/1743537069864727675" target="_blank" rel="noopener">Airbnb</a>.</p>
 
     <div class="mono" style="margin-top:18px;">Metodi di pagamento accettati</div>
     <div class="pay-badges">
@@ -545,6 +571,25 @@
 })();
 </script>
 
+<dialog class="rec-pannello" aria-labelledby="rec-titolo">
+  <div class="rec-testa">
+    <h2 id="rec-titolo">Recensioni degli ospiti</h2>
+    <button type="button" class="rec-chiudi" aria-label="Chiudi">&times;</button>
+  </div>
+  <div class="rec-corpo">
+    <p class="rec-voto"><strong>7,7/10</strong> su 14 recensioni Booking.com</p>
+    <ul>
+      <li><blockquote>«Ci siamo trovati benissimo. Camera pulita e confortevole, posizione perfetta per girare la città. Il check-in è stato semplice.» <cite>Andrea, Booking.com, 10/10, marzo 2025</cite></blockquote></li>
+      <li><blockquote>«Ottima posizione per assistere alla partita di rugby allo stadio Olimpico. Buona posizione, servizi forniti con cura, pulito.» <cite>Lorna, Booking.com, 9/10, marzo 2025 (tradotta dall'inglese)</cite></blockquote></li>
+      <li><blockquote>«La camera era dotata di tutto il necessario e il soggiorno è stato ottimo. Il letto era incredibilmente comodo e l'arredamento tutto nuovo, curato nei minimi dettagli. Il bagno era spazioso e pratico, con una doccia ampia e funzionale. Sicuramente ci tornerò non appena avrò l'occasione di tornare a Roma!» <cite>Roberto, Booking.com, 10/10, novembre 2024</cite></blockquote></li>
+      <li><blockquote>«Ho soggiornato per una notte a Roma in occasione del concerto di Einaudi all'auditorium parco della musica. La struttura era in una posizione molto comoda a 10' a piedi dal parco e a 30' d'autobus da stazione Termini. A disposizione camera da letto, bagno e cucina in un appartamento anni 60. Ambiente molto pulito, materassi comodissimi, aria condizionata, condominio silenzioso.» <cite>Cristina, Booking.com, 7/10, giugno 2025</cite></blockquote></li>
+      <li><blockquote>«Spaziosa, pulita. In cucina c'erano alcuni prodotti confezionati per la colazione e saponi in bagno. Posizione ottima per raggiungere a piedi lo stadio Olimpico. 4 piano con ascensore. Presenza di aria condizionata.» <cite>Giulia, Booking.com, 7/10, luglio 2025</cite></blockquote></li>
+      <li><blockquote>«[…] La camera è pulita e in condizioni perfette, proprio come descritto. La posizione è ideale, ben collegata al centro […]. Consiglio vivamente questa struttura per l'ottimo servizio, i collegamenti con il centro della città, la comunicazione con il gestore e la pulizia impeccabile.» <cite>Stefania, Booking.com, 10/10, novembre 2024</cite></blockquote></li>
+    </ul>
+    <p class="rec-fonti">Qui trovi una selezione. Le trovi tutte su <a href="https://www.booking.com/hotel/it/bqa-boutique-rooms-rome-flaminio.it.html" target="_blank" rel="noopener">Booking.com</a>.</p>
+  </div>
+</dialog>
+<script src="/struttura.js"></script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>
