@@ -1,5 +1,5 @@
 /* ============================================================
-   BQA homesandvillas — script condivisi del sito
+   BQAhomesandvillas — script condivisi del sito
    Tutte le pagine IT/EN sono statiche: il dizionario delle
    traduzioni e lo switch di lingua JS sono stati rimossi.
    Qui restano solo gli helper usati dalle pagine (modali,
