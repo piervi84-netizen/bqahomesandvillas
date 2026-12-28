@@ -82,6 +82,7 @@ img,svg,picture{ max-width:100%; height:auto; display:block; }
 .hero-bg{ position:absolute; inset:0; z-index:0; }
 .hero-bg-slide{ position:absolute; inset:0; opacity:0; overflow:hidden; transition:opacity 1.2s ease; }
 .hero-bg-slide.active{ opacity:1; }
+.hero-bg-slide picture{ display:contents; }
 .hero-bg-slide img{ width:100%; height:100%; object-fit:cover; display:block; transform:scale(1); }
 .hero-bg-slide.active img{ animation: hero-kenburns 6s ease-in-out forwards; }
 @keyframes hero-kenburns{ from{ transform:scale(1); } to{ transform:scale(1.08); } }
@@ -132,7 +133,7 @@ img,svg,picture{ max-width:100%; height:auto; display:block; }
 .keytag .photo picture{ height:100%; }
 .keytag .photo img{ width:100%; height:100%; object-fit:cover; }
 .keytag .body{ padding: 20px 22px 24px; border-top: 1px dashed var(--line); display:flex; flex-direction:column; flex:1; }
-.keytag h3{ font-size:1.3rem; margin-bottom:.25em; }
+.keytag h2{ font-size:1.3rem; margin-bottom:.25em; }
 .keytag .specs{ display:flex; gap:14px; margin-top:auto; padding-top:10px; flex-wrap:wrap; }
 .keytag .specs span{ font-family:'JetBrains Mono', monospace; font-size:.72rem; letter-spacing:.05em; text-transform:uppercase; color:var(--ink-soft); background:var(--bg); border:1px solid var(--line); border-radius:20px; padding:4px 10px; }
 

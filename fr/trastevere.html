@@ -97,10 +97,10 @@
 </head>
 <body>
 
-<header class="site-header">
+<header class="site-header"><script>document.currentScript.parentNode.classList.add("js-nav");</script>
   <nav class="nav">
     <a href="/fr/" class="brand">BQA<span>homes</span>andvillas</a>
-    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu et langues"><span>FR</span><span class="nav-toggle-icon" aria-hidden="true"></span></button>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="FR, Menu et langues"><span>FR</span><span class="nav-toggle-icon" aria-hidden="true"></span></button>
     <div class="nav-right" id="nav-menu">
       <ul class="nav-links">
         <li><a href="/fr/#strutture">Logements</a></li>
@@ -131,10 +131,10 @@
     <div class="top-carosello" role="group" aria-label="Avis des voyageurs">
       <button type="button" class="car-freccia" data-dir="-1" aria-label="Avis précédent" disabled>&#8249;</button>
       <ul class="car-lista" tabindex="0" aria-label="Avis, faites défiler pour les lire">
-        <li role="group" aria-label="Avis 1 sur 4"><blockquote>« Appartement confortable, propre, avec des lits confortables. Excellent emplacement aussi. » <cite>Cesarini, Booking.com, 10/10, octobre 2026 (traduit de l'italien)</cite></blockquote></li>
-        <li role="group" aria-label="Avis 2 sur 4"><blockquote>« Il y avait tout ce dont je pouvais avoir besoin et c'était d'une propreté impeccable. » <cite>Hannah, Booking.com, 10/10, septembre 2026 (traduit de l'anglais)</cite></blockquote></li>
-        <li role="group" aria-label="Avis 3 sur 4"><blockquote>« À deux pas du Ponte Cestio et près des meilleurs restaurants de Trastevere… » <cite>Roberto, Booking.com, 10/10, décembre 2025 (traduit de l'italien)</cite></blockquote></li>
-        <li role="group" aria-label="Avis 4 sur 4"><blockquote>« Excellent emplacement, authentique bâtiment historique italien, une vraie expérience italienne. » <cite>Bradley, Booking.com, 10/10, septembre 2026 (traduit de l'anglais)</cite></blockquote></li>
+        <li aria-label="Avis 1 sur 4"><blockquote>« Appartement confortable, propre, avec des lits confortables. Excellent emplacement aussi. » <cite>Cesarini, Booking.com, 10/10, octobre 2026 (traduit de l'italien)</cite></blockquote></li>
+        <li aria-label="Avis 2 sur 4"><blockquote>« Il y avait tout ce dont je pouvais avoir besoin et c'était d'une propreté impeccable. » <cite>Hannah, Booking.com, 10/10, septembre 2026 (traduit de l'anglais)</cite></blockquote></li>
+        <li aria-label="Avis 3 sur 4"><blockquote>« À deux pas du Ponte Cestio et près des meilleurs restaurants de Trastevere… » <cite>Roberto, Booking.com, 10/10, décembre 2025 (traduit de l'italien)</cite></blockquote></li>
+        <li aria-label="Avis 4 sur 4"><blockquote>« Excellent emplacement, authentique bâtiment historique italien, une vraie expérience italienne. » <cite>Bradley, Booking.com, 10/10, septembre 2026 (traduit de l'anglais)</cite></blockquote></li>
       </ul>
       <button type="button" class="car-freccia" data-dir="1" aria-label="Avis suivant">&#8250;</button>
       <span class="sr-only" aria-live="polite"></span>
@@ -155,23 +155,23 @@
 
 <section class="section top-galleria">
   <div class="gallery-grid">
-    <button type="button" class="gallery-thumb" data-lightbox-index="0"><img src="/images/Trastevere/salone2.webp" width="1301" height="1920" alt="Salon ouvert avec bibliothèque et œuvre d'art" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="1"><img src="/images/Trastevere/salone4.webp" width="1024" height="683" alt="Salon ouvert avec canapé-lit double et kitchenette" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="2"><img src="/images/Trastevere/salone1.webp" width="1920" height="1280" alt="Salon avec canapé, miroir et portes en bois" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="0"><img src="/images/Trastevere/salone2.webp" srcset="/images/Trastevere/salone2-640.webp 640w, /images/Trastevere/salone2.webp 1301w" sizes="(max-width:768px) 50vw, 220px" width="1301" height="1920" alt="Salon ouvert avec bibliothèque et œuvre d'art" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="1"><img src="/images/Trastevere/salone4.webp" srcset="/images/Trastevere/salone4-640.webp 640w, /images/Trastevere/salone4.webp 1024w" sizes="(max-width:768px) 50vw, 220px" width="1024" height="683" alt="Salon ouvert avec canapé-lit double et kitchenette" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="2"><img src="/images/Trastevere/salone1.webp" srcset="/images/Trastevere/salone1-640.webp 640w, /images/Trastevere/salone1.webp 1920w" sizes="(max-width:768px) 50vw, 220px" width="1920" height="1280" alt="Salon avec canapé, miroir et portes en bois" loading="lazy"></button>
     <button type="button" class="gallery-thumb" data-lightbox-index="3"><img src="/images/Trastevere/camera1.webp" width="576" height="768" alt="Chambre avec lit double, Smart TV et coffre en bois" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="4"><img src="/images/Trastevere/camera2.webp" width="1280" height="1920" alt="Chambre avec Smart TV mural et coffre en bois" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="5"><img src="/images/Trastevere/ufficio1.webp" width="1104" height="1920" alt="Bureau avec chaise" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="6"><img src="/images/Trastevere/cucina1.webp" width="1280" height="1920" alt="Cuisine entièrement équipée avec évier et plaque à induction" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="7"><img src="/images/Trastevere/cucina2.webp" width="1920" height="1301" alt="Cuisine avec placards, étagères et micro-ondes" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="8"><img src="/images/Trastevere/cucina3.webp" width="1920" height="1280" alt="Huile d'olive, épices et ustensiles dans la cuisine" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="9"><img src="/images/Trastevere/pranzo1.webp" width="1335" height="1920" alt="Table à manger ronde pour quatre personnes" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="10"><img src="/images/Trastevere/pranzo2.webp" width="1280" height="1920" alt="Détail de la table à manger avec une coupe de fruits" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="11"><img src="/images/Trastevere/bagno1.webp" width="1280" height="1920" alt="Salle de bain avec lavabo sur colonne vue depuis la porte" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="12"><img src="/images/Trastevere/bagno2.webp" width="1280" height="1920" alt="Lavabo sur colonne avec miroir" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="4"><img src="/images/Trastevere/camera2.webp" srcset="/images/Trastevere/camera2-640.webp 640w, /images/Trastevere/camera2.webp 1280w" sizes="(max-width:768px) 50vw, 220px" width="1280" height="1920" alt="Chambre avec Smart TV mural et coffre en bois" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="5"><img src="/images/Trastevere/ufficio1.webp" srcset="/images/Trastevere/ufficio1-640.webp 640w, /images/Trastevere/ufficio1.webp 1104w" sizes="(max-width:768px) 50vw, 220px" width="1104" height="1920" alt="Bureau avec chaise" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="6"><img src="/images/Trastevere/cucina1.webp" srcset="/images/Trastevere/cucina1-640.webp 640w, /images/Trastevere/cucina1.webp 1280w" sizes="(max-width:768px) 50vw, 220px" width="1280" height="1920" alt="Cuisine entièrement équipée avec évier et plaque à induction" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="7"><img src="/images/Trastevere/cucina2.webp" srcset="/images/Trastevere/cucina2-640.webp 640w, /images/Trastevere/cucina2.webp 1920w" sizes="(max-width:768px) 50vw, 220px" width="1920" height="1301" alt="Cuisine avec placards, étagères et micro-ondes" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="8"><img src="/images/Trastevere/cucina3.webp" srcset="/images/Trastevere/cucina3-640.webp 640w, /images/Trastevere/cucina3.webp 1920w" sizes="(max-width:768px) 50vw, 220px" width="1920" height="1280" alt="Huile d'olive, épices et ustensiles dans la cuisine" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="9"><img src="/images/Trastevere/pranzo1.webp" srcset="/images/Trastevere/pranzo1-640.webp 640w, /images/Trastevere/pranzo1.webp 1335w" sizes="(max-width:768px) 50vw, 220px" width="1335" height="1920" alt="Table à manger ronde pour quatre personnes" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="10"><img src="/images/Trastevere/pranzo2.webp" srcset="/images/Trastevere/pranzo2-640.webp 640w, /images/Trastevere/pranzo2.webp 1280w" sizes="(max-width:768px) 50vw, 220px" width="1280" height="1920" alt="Détail de la table à manger avec une coupe de fruits" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="11"><img src="/images/Trastevere/bagno1.webp" srcset="/images/Trastevere/bagno1-640.webp 640w, /images/Trastevere/bagno1.webp 1280w" sizes="(max-width:768px) 50vw, 220px" width="1280" height="1920" alt="Salle de bain avec lavabo sur colonne vue depuis la porte" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="12"><img src="/images/Trastevere/bagno2.webp" srcset="/images/Trastevere/bagno2-640.webp 640w, /images/Trastevere/bagno2.webp 1280w" sizes="(max-width:768px) 50vw, 220px" width="1280" height="1920" alt="Lavabo sur colonne avec miroir" loading="lazy"></button>
     <button type="button" class="gallery-thumb" data-lightbox-index="13"><img src="/images/Trastevere/bagno3.webp" width="720" height="480" alt="Douche avec pommeau" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="14"><img src="/images/Trastevere/bagno4.webp" width="1280" height="1920" alt="Salle de bain avec bidet et lave-linge" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="15"><img src="/images/Trastevere/balcone1.webp" width="1131" height="1920" alt="Porte-fenêtre donnant sur le petit balcon qui domine la cour intérieure" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="16"><img src="/images/Trastevere/balcone2.webp" width="1205" height="1920" alt="Le clocher de Santa Cecilia vu depuis le balcon" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="14"><img src="/images/Trastevere/bagno4.webp" srcset="/images/Trastevere/bagno4-640.webp 640w, /images/Trastevere/bagno4.webp 1280w" sizes="(max-width:768px) 50vw, 220px" width="1280" height="1920" alt="Salle de bain avec bidet et lave-linge" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="15"><img src="/images/Trastevere/balcone1.webp" srcset="/images/Trastevere/balcone1-640.webp 640w, /images/Trastevere/balcone1.webp 1131w" sizes="(max-width:768px) 50vw, 220px" width="1131" height="1920" alt="Porte-fenêtre donnant sur le petit balcon qui domine la cour intérieure" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="16"><img src="/images/Trastevere/balcone2.webp" srcset="/images/Trastevere/balcone2-640.webp 640w, /images/Trastevere/balcone2.webp 1205w" sizes="(max-width:768px) 50vw, 220px" width="1205" height="1920" alt="Le clocher de Santa Cecilia vu depuis le balcon" loading="lazy"></button>
   </div>
 </section>
 
@@ -227,12 +227,12 @@
   <h2>Vivre Trastevere</h2>
   <p class="lede">Nous sommes en plein cœur authentique de Rome : places pavées, églises séculaires et ruelles qui sentent la trattoria. Voici un aperçu du quartier, à deux pas du logement.</p>
   <div class="zona-grid">
-    <button type="button" class="zona-thumb" data-lightbox-index="0"><img src="/images/Quartiere-Trastevere/vicolo-scooter.webp" width="1280" height="1920" alt="Ruelle pavée de Trastevere avec scooters et lierre" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="1"><img src="/images/Quartiere-Trastevere/vicolo-edera.webp" width="1440" height="1920" alt="Bâtiment ocre et trattoria avec du lierre à Trastevere" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="2"><img src="/images/Quartiere-Trastevere/pizzeria.webp" width="1440" height="1920" alt="Tables en terrasse d'une pizzeria dans une ruelle de Trastevere" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="3"><img src="/images/Quartiere-Trastevere/ristorante-sera.webp" width="1920" height="1371" alt="Dîner en plein air sous les fleurs à Trastevere" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="4"><img src="/images/Quartiere-Trastevere/pizza.webp" width="1280" height="1920" alt="Pizza romaine dans une pizzeria de Trastevere" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="5"><img src="/images/Quartiere-Trastevere/tagliere.webp" width="1280" height="1920" alt="Planche de charcuterie et pizza dans un restaurant de Trastevere" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="0"><img src="/images/Quartiere-Trastevere/vicolo-scooter.webp" srcset="/images/Quartiere-Trastevere/vicolo-scooter-640.webp 640w, /images/Quartiere-Trastevere/vicolo-scooter.webp 1280w" sizes="(max-width:768px) 50vw, 220px" width="1280" height="1920" alt="Ruelle pavée de Trastevere avec scooters et lierre" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="1"><img src="/images/Quartiere-Trastevere/vicolo-edera.webp" srcset="/images/Quartiere-Trastevere/vicolo-edera-640.webp 640w, /images/Quartiere-Trastevere/vicolo-edera.webp 1440w" sizes="(max-width:768px) 50vw, 220px" width="1440" height="1920" alt="Bâtiment ocre et trattoria avec du lierre à Trastevere" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="2"><img src="/images/Quartiere-Trastevere/pizzeria.webp" srcset="/images/Quartiere-Trastevere/pizzeria-640.webp 640w, /images/Quartiere-Trastevere/pizzeria.webp 1440w" sizes="(max-width:768px) 50vw, 220px" width="1440" height="1920" alt="Tables en terrasse d'une pizzeria dans une ruelle de Trastevere" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="3"><img src="/images/Quartiere-Trastevere/ristorante-sera.webp" srcset="/images/Quartiere-Trastevere/ristorante-sera-640.webp 640w, /images/Quartiere-Trastevere/ristorante-sera.webp 1920w" sizes="(max-width:768px) 50vw, 220px" width="1920" height="1371" alt="Dîner en plein air sous les fleurs à Trastevere" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="4"><img src="/images/Quartiere-Trastevere/pizza.webp" srcset="/images/Quartiere-Trastevere/pizza-640.webp 640w, /images/Quartiere-Trastevere/pizza.webp 1280w" sizes="(max-width:768px) 50vw, 220px" width="1280" height="1920" alt="Pizza romaine dans une pizzeria de Trastevere" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="5"><img src="/images/Quartiere-Trastevere/tagliere.webp" srcset="/images/Quartiere-Trastevere/tagliere-640.webp 640w, /images/Quartiere-Trastevere/tagliere.webp 1280w" sizes="(max-width:768px) 50vw, 220px" width="1280" height="1920" alt="Planche de charcuterie et pizza dans un restaurant de Trastevere" loading="lazy"></button>
   </div>
   <button type="button" class="btn btn-outline-dark" id="zona-lightbox-open" style="margin-top:18px;">Voir plus de photos du quartier</button>
 </section>

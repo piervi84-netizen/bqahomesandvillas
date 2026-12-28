@@ -5,10 +5,10 @@
   var KEY = 'bqa_consent';
   var LANG = (document.documentElement.lang || '').toLowerCase().slice(0, 2);
   var STR = {
-    en: { text: 'We use analytics cookies (Google Analytics) to understand how the site is used and improve it. You can accept or decline. <a href="/en/privacy.html" style="color:inherit;text-decoration:underline">Privacy</a>', yes: 'Accept', no: 'Decline' },
-    fr: { text: 'Nous utilisons des cookies d\'analyse (Google Analytics) pour comprendre l\'utilisation du site et l\'améliorer. Vous pouvez accepter ou refuser. <a href="/en/privacy.html" style="color:inherit;text-decoration:underline">Confidentialité (en anglais)</a>', yes: 'Accepter', no: 'Refuser' },
-    de: { text: 'Wir verwenden Analyse-Cookies (Google Analytics), um zu verstehen, wie die Website genutzt wird, und sie zu verbessern. Sie können akzeptieren oder ablehnen. <a href="/en/privacy.html" style="color:inherit;text-decoration:underline">Datenschutz (auf Englisch)</a>', yes: 'Akzeptieren', no: 'Ablehnen' },
-    it: { text: 'Usiamo cookie di analisi (Google Analytics) per capire come viene usato il sito e migliorarlo. Puoi accettare o rifiutare. <a href="/privacy.html" style="color:inherit;text-decoration:underline">Privacy</a>', yes: 'Accetta', no: 'Rifiuta' }
+    en: { text: 'We use analytics cookies (Google Analytics) to improve the site. <a href="/en/privacy.html" style="color:inherit;text-decoration:underline">Privacy</a>', yes: 'Accept', no: 'Decline' },
+    fr: { text: 'Cookies d\'analyse (Google Analytics) pour améliorer le site. <a href="/en/privacy.html" style="color:inherit;text-decoration:underline">Confidentialité (EN)</a>', yes: 'Accepter', no: 'Refuser' },
+    de: { text: 'Analyse-Cookies (Google Analytics), um die Website zu verbessern. <a href="/en/privacy.html" style="color:inherit;text-decoration:underline">Datenschutz (EN)</a>', yes: 'Akzeptieren', no: 'Ablehnen' },
+    it: { text: 'Usiamo cookie di analisi (Google Analytics) per migliorare il sito. <a href="/privacy.html" style="color:inherit;text-decoration:underline">Privacy</a>', yes: 'Accetta', no: 'Rifiuta' }
   };
   var T = STR[LANG] || STR.it;
 
@@ -51,8 +51,12 @@
     var d = document.createElement('div');
     d.setAttribute('role', 'dialog');
     d.setAttribute('aria-label', 'Cookie');
-    d.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:#222;border:1px solid #ddd;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:14px 16px;font:14px/1.45 system-ui,sans-serif;';
-    d.innerHTML = '<p style="margin:0 0 10px">' + T.text + '</p><div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" data-c="no" style="padding:8px 14px;border:1px solid #bbb;background:#fff;border-radius:6px;cursor:pointer">' + T.no + '</button><button type="button" data-c="yes" style="padding:8px 14px;border:0;background:#222;color:#fff;border-radius:6px;cursor:pointer">' + T.yes + '</button></div>';
+    /* Basso e su una riga; se c'e' la barra "Prenota Diretto" sta sopra la barra */
+    var bar = document.getElementById('mobile-book-cta');
+    var sotto = bar && bar.offsetHeight ? bar.offsetHeight + 8 : 10;
+    var btn = 'min-height:40px;padding:0 12px;border-radius:6px;cursor:pointer;font:600 13px system-ui,sans-serif;';
+    d.style.cssText = 'position:fixed;left:10px;right:10px;bottom:' + sotto + 'px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:#222;border:1px solid #ddd;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:8px 10px;font:12.5px/1.35 system-ui,sans-serif;display:flex;align-items:center;gap:10px;';
+    d.innerHTML = '<p style="margin:0;flex:1 1 auto">' + T.text + '</p><div style="display:flex;gap:6px;flex:0 0 auto"><button type="button" data-c="no" style="' + btn + 'border:1px solid #222;background:#fff;color:#222">' + T.no + '</button><button type="button" data-c="yes" style="' + btn + 'border:1px solid #222;background:#222;color:#fff">' + T.yes + '</button></div>';
     d.addEventListener('click', function (e) {
       var c = e.target.getAttribute && e.target.getAttribute('data-c');
       if (!c) return;
@@ -62,6 +66,26 @@
       if (onChoice) onChoice(c);
     });
     document.body.appendChild(d);
+    return d;
+  }
+
+  /* Prima visita: se l'avviso coprirebbe il pulsante per prenotare, aspetta che l'ospite scorra.
+     Nel frattempo nessun cookie e nessun tracciamento. */
+  function primaVisita() {
+    /* .top-wa: Trastevere e Flaminio; .card .cta: link.html (nascosti quelli dell'altra lingua) */
+    var wa = [].filter.call(document.querySelectorAll('.top-wa, .card .cta'), function (e) { return e.offsetHeight; })[0];
+    function libero() {
+      if (!wa) return true;
+      var r = wa.getBoundingClientRect();
+      return r.bottom < innerHeight - 130 || r.top > innerHeight;
+    }
+    if (libero()) return banner();
+    function prova() {
+      if (document.querySelector('div[role="dialog"][aria-label="Cookie"]') || get()) return stop();
+      if (libero()) { stop(); banner(); }
+    }
+    function stop() { window.removeEventListener('scroll', prova); }
+    window.addEventListener('scroll', prova, { passive: true });
   }
 
   /* Revoca: cancella i cookie _ga* su tutti i domini possibili */
@@ -90,6 +114,6 @@
   var v = get();
   if (v === 'granted') loadGA();
   else if (v !== 'denied') {
-    if (document.body) banner(); else document.addEventListener('DOMContentLoaded', function () { banner(); });
+    if (document.body) primaVisita(); else document.addEventListener('DOMContentLoaded', primaVisita);
   }
 })();

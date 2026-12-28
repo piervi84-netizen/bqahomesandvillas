@@ -96,10 +96,10 @@
 </head>
 <body>
 
-<header class="site-header">
+<header class="site-header"><script>document.currentScript.parentNode.classList.add("js-nav");</script>
   <nav class="nav">
     <a href="/fr/" class="brand">BQA<span>homes</span>andvillas</a>
-    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu et langues"><span>FR</span><span class="nav-toggle-icon" aria-hidden="true"></span></button>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="FR, Menu et langues"><span>FR</span><span class="nav-toggle-icon" aria-hidden="true"></span></button>
     <div class="nav-right" id="nav-menu">
       <ul class="nav-links">
         <li><a href="/fr/#strutture">Logements</a></li>
@@ -124,18 +124,19 @@
   </div>
   <div class="top-foto">
     <picture>
+      <source media="(max-width:768px)" srcset="/images/Flaminio/15-800.webp" type="image/webp">
       <source srcset="/images/Flaminio/15.webp" type="image/webp">
-      <img src="/images/Flaminio/15.JPG" width="1895" height="2527" alt="Vue de BQA Fracassini Rooms Rome-Flaminio">
+      <img fetchpriority="high" src="/images/Flaminio/15.JPG" width="1895" height="2527" alt="Vue de BQA Fracassini Rooms Rome-Flaminio">
     </picture>
   </div>
   <div class="top-azione">
     <div class="top-carosello" role="group" aria-label="Avis des voyageurs">
       <button type="button" class="car-freccia" data-dir="-1" aria-label="Avis précédent" disabled>&#8249;</button>
       <ul class="car-lista" tabindex="0" aria-label="Avis, faites défiler pour les lire">
-        <li role="group" aria-label="Avis 1 sur 4"><blockquote>« Nous avons passé un très bon séjour. Chambre propre et confortable, emplacement parfait pour visiter la ville. » <cite>Andrea, Booking.com, 10/10, mars 2025 (traduit de l'italien)</cite></blockquote></li>
-        <li role="group" aria-label="Avis 2 sur 4"><blockquote>« Excellent emplacement pour assister au match de rugby au Stadio Olimpico. » <cite>Lorna, Booking.com, 9/10, mars 2025 (traduit de l'anglais)</cite></blockquote></li>
-        <li role="group" aria-label="Avis 3 sur 4"><blockquote>« La chambre était équipée de tout le nécessaire et le séjour a été excellent. » <cite>Roberto, Booking.com, 10/10, novembre 2024 (traduit de l'italien)</cite></blockquote></li>
-        <li role="group" aria-label="Avis 4 sur 4"><blockquote>« Lieu très propre, matelas très confortables, climatisation, immeuble calme. » <cite>Cristina, Booking.com, 7/10, juin 2025 (traduit de l'italien)</cite></blockquote></li>
+        <li aria-label="Avis 1 sur 4"><blockquote>« Nous avons passé un très bon séjour. Chambre propre et confortable, emplacement parfait pour visiter la ville. » <cite>Andrea, Booking.com, 10/10, mars 2025 (traduit de l'italien)</cite></blockquote></li>
+        <li aria-label="Avis 2 sur 4"><blockquote>« Excellent emplacement pour assister au match de rugby au Stadio Olimpico. » <cite>Lorna, Booking.com, 9/10, mars 2025 (traduit de l'anglais)</cite></blockquote></li>
+        <li aria-label="Avis 3 sur 4"><blockquote>« La chambre était équipée de tout le nécessaire et le séjour a été excellent. » <cite>Roberto, Booking.com, 10/10, novembre 2024 (traduit de l'italien)</cite></blockquote></li>
+        <li aria-label="Avis 4 sur 4"><blockquote>« Lieu très propre, matelas très confortables, climatisation, immeuble calme. » <cite>Cristina, Booking.com, 7/10, juin 2025 (traduit de l'italien)</cite></blockquote></li>
       </ul>
       <button type="button" class="car-freccia" data-dir="1" aria-label="Avis suivant">&#8250;</button>
       <span class="sr-only" aria-live="polite"></span>
@@ -156,17 +157,17 @@
 
 <section class="section top-galleria">
   <div class="gallery-grid">
-    <button type="button" class="gallery-thumb" data-lightbox-index="0"><img src="/images/Flaminio/1.webp" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="1"><img src="/images/Flaminio/2.webp" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="2"><img src="/images/Flaminio/3.webp" width="3024" height="4032" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="3"><img src="/images/Flaminio/4.webp" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="4"><img src="/images/Flaminio/5.webp" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="5"><img src="/images/Flaminio/7.webp" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="6"><img src="/images/Flaminio/8.webp" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="7"><img src="/images/Flaminio/9.webp" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="8"><img src="/images/Flaminio/10.webp" width="3024" height="4032" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="9"><img src="/images/Flaminio/11.webp" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
-    <button type="button" class="gallery-thumb" data-lightbox-index="10"><img src="/images/Flaminio/12.webp" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="0"><img src="/images/Flaminio/1.webp" srcset="/images/Flaminio/1-640.webp 640w, /images/Flaminio/1.webp 1440w" sizes="(max-width:768px) 50vw, 220px" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="1"><img src="/images/Flaminio/2.webp" srcset="/images/Flaminio/2-640.webp 640w, /images/Flaminio/2.webp 1440w" sizes="(max-width:768px) 50vw, 220px" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="2"><img src="/images/Flaminio/3.webp" srcset="/images/Flaminio/3-640.webp 640w, /images/Flaminio/3.webp 3024w" sizes="(max-width:768px) 50vw, 220px" width="3024" height="4032" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="3"><img src="/images/Flaminio/4.webp" srcset="/images/Flaminio/4-640.webp 640w, /images/Flaminio/4.webp 1440w" sizes="(max-width:768px) 50vw, 220px" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="4"><img src="/images/Flaminio/5.webp" srcset="/images/Flaminio/5-640.webp 640w, /images/Flaminio/5.webp 1440w" sizes="(max-width:768px) 50vw, 220px" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="5"><img src="/images/Flaminio/7.webp" srcset="/images/Flaminio/7-640.webp 640w, /images/Flaminio/7.webp 1440w" sizes="(max-width:768px) 50vw, 220px" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="6"><img src="/images/Flaminio/8.webp" srcset="/images/Flaminio/8-640.webp 640w, /images/Flaminio/8.webp 1440w" sizes="(max-width:768px) 50vw, 220px" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="7"><img src="/images/Flaminio/9.webp" srcset="/images/Flaminio/9-640.webp 640w, /images/Flaminio/9.webp 1440w" sizes="(max-width:768px) 50vw, 220px" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="8"><img src="/images/Flaminio/10.webp" srcset="/images/Flaminio/10-640.webp 640w, /images/Flaminio/10.webp 3024w" sizes="(max-width:768px) 50vw, 220px" width="3024" height="4032" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="9"><img src="/images/Flaminio/11.webp" srcset="/images/Flaminio/11-640.webp 640w, /images/Flaminio/11.webp 1440w" sizes="(max-width:768px) 50vw, 220px" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
+    <button type="button" class="gallery-thumb" data-lightbox-index="10"><img src="/images/Flaminio/12.webp" srcset="/images/Flaminio/12-640.webp 640w, /images/Flaminio/12.webp 1440w" sizes="(max-width:768px) 50vw, 220px" width="1440" height="1920" alt="BQA Fracassini Rooms Rome-Flaminio" loading="lazy"></button>
   </div>
 </section>
 
@@ -213,15 +214,15 @@
   <h2>Vivre Flaminio</h2>
   <p class="lede">Nous sommes situés dans le quartier Flaminio, entre la verdure de la Villa Borghese et l'élégance de Parioli. Un quartier résidentiel et soigné, où l'art contemporain du MAXXI, la musique de l'Auditorium Parco della Musica et l'énergie du Stadio Olimpico se rejoignent le long du Tibre, jusqu'au charmant Ponte Milvio. Le tram 2 vous emmène au métro Flaminio (ligne A), d'où vous rejoignez le reste de la ville.</p>
   <div class="zona-grid">
-    <button type="button" class="zona-thumb" data-lightbox-index="0"><img src="/images/Quartiere-Flaminio/1.webp" width="1280" height="1920" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="1"><img src="/images/Quartiere-Flaminio/2.webp" width="2400" height="1600" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="2"><img src="/images/Quartiere-Flaminio/3.webp" width="1920" height="1280" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="3"><img src="/images/Quartiere-Flaminio/4.webp" width="2400" height="1600" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="4"><img src="/images/Quartiere-Flaminio/5.webp" width="1920" height="1280" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="5"><img src="/images/Quartiere-Flaminio/6.webp" width="1920" height="1440" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="6"><img src="/images/Quartiere-Flaminio/7.webp" width="1920" height="1441" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="7"><img src="/images/Quartiere-Flaminio/8.webp" width="1440" height="1920" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
-    <button type="button" class="zona-thumb" data-lightbox-index="8"><img src="/images/Quartiere-Flaminio/9.webp" width="768" height="768" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="0"><img src="/images/Quartiere-Flaminio/1.webp" srcset="/images/Quartiere-Flaminio/1-640.webp 640w, /images/Quartiere-Flaminio/1.webp 1280w" sizes="(max-width:768px) 50vw, 220px" width="1280" height="1920" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="1"><img src="/images/Quartiere-Flaminio/2.webp" srcset="/images/Quartiere-Flaminio/2-640.webp 640w, /images/Quartiere-Flaminio/2.webp 2400w" sizes="(max-width:768px) 50vw, 220px" width="2400" height="1600" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="2"><img src="/images/Quartiere-Flaminio/3.webp" srcset="/images/Quartiere-Flaminio/3-640.webp 640w, /images/Quartiere-Flaminio/3.webp 1920w" sizes="(max-width:768px) 50vw, 220px" width="1920" height="1280" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="3"><img src="/images/Quartiere-Flaminio/4.webp" srcset="/images/Quartiere-Flaminio/4-640.webp 640w, /images/Quartiere-Flaminio/4.webp 2400w" sizes="(max-width:768px) 50vw, 220px" width="2400" height="1600" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="4"><img src="/images/Quartiere-Flaminio/5.webp" srcset="/images/Quartiere-Flaminio/5-640.webp 640w, /images/Quartiere-Flaminio/5.webp 1920w" sizes="(max-width:768px) 50vw, 220px" width="1920" height="1280" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="5"><img src="/images/Quartiere-Flaminio/6.webp" srcset="/images/Quartiere-Flaminio/6-640.webp 640w, /images/Quartiere-Flaminio/6.webp 1920w" sizes="(max-width:768px) 50vw, 220px" width="1920" height="1440" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="6"><img src="/images/Quartiere-Flaminio/7.webp" srcset="/images/Quartiere-Flaminio/7-640.webp 640w, /images/Quartiere-Flaminio/7.webp 1920w" sizes="(max-width:768px) 50vw, 220px" width="1920" height="1441" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="7"><img src="/images/Quartiere-Flaminio/8.webp" srcset="/images/Quartiere-Flaminio/8-640.webp 640w, /images/Quartiere-Flaminio/8.webp 1440w" sizes="(max-width:768px) 50vw, 220px" width="1440" height="1920" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
+    <button type="button" class="zona-thumb" data-lightbox-index="8"><img src="/images/Quartiere-Flaminio/9.webp" srcset="/images/Quartiere-Flaminio/9-640.webp 640w, /images/Quartiere-Flaminio/9.webp 768w" sizes="(max-width:768px) 50vw, 220px" width="768" height="768" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
     <button type="button" class="zona-thumb" data-lightbox-index="9"><img src="/images/Quartiere-Flaminio/10.webp" width="622" height="768" alt="Vues du quartier de Flaminio, Rome" loading="lazy"></button>
   </div>
   <button type="button" class="btn btn-outline-dark" id="zona-lightbox-open" style="margin-top:18px;">Voir plus de photos du quartier</button>
