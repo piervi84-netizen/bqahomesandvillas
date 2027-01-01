@@ -140,6 +140,12 @@
       <span class="sr-only" aria-live="polite"></span>
     </div>
     <button type="button" class="rec-apri" aria-haspopup="dialog">Read the reviews</button>
+    <div class="top-date" role="group" aria-label="Choose your dates, if you know them">
+      <label>Check-in<input type="date" id="top-arrivo"></label>
+      <label>Check-out<input type="date" id="top-partenza"></label>
+      <label>Guests<select id="top-ospiti"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+      <p class="top-date-errore" role="alert" hidden>Check-out must be after check-in.</p>
+    </div>
     <a class="top-wa" href="https://wa.me/393892570302?text=Hello%2C%20I%20would%20like%20to%20check%20availability%20for%20BQA%20San%20Crisogono%20Apartments%20Rome-Trastevere" target="_blank" rel="noopener">Check availability on WhatsApp</a>
     <ul class="top-note">
       <li>Free cancellation up to 5 days before arrival</li>

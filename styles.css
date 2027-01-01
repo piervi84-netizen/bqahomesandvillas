@@ -500,6 +500,14 @@ footer .footer-logo{ height:36px; width:auto; margin:0 auto 14px; border-radius:
 .top-voto:hover{ text-decoration:underline; }
 .top-wa{ display:block; text-align:center; text-decoration:none; background:var(--olive); color:var(--bg); font-weight:600; padding:15px 18px; border-radius:999px; margin:8px 0 12px; }
 .top-wa:hover{ background:#4d5934; }
+.top-date{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto; gap:8px; margin:10px 0 2px; }
+.top-date label{ font-size:.8rem; color:var(--ink-soft); min-width:0; }
+.top-date input, .top-date select{ display:block; width:100%; min-width:0; height:46px; margin-top:3px; padding:0 8px; font:500 16px 'Inter', sans-serif; color:var(--ink); background:var(--card); border:1px solid rgba(30,27,22,.45); border-radius:10px; }
+.top-date input{ -webkit-appearance:none; appearance:none; text-align:left; }
+.top-date input::-webkit-date-and-time-value{ text-align:left; }
+.top-date input::-webkit-calendar-picker-indicator{ margin-left:0; }
+.top-date select{ min-width:62px; }
+.top-date-errore{ grid-column:1/-1; margin:0; font-size:.88rem; color:var(--terracotta); }
 .top-note{ list-style:none; margin:0; padding:0; font-size:.93rem; color:var(--ink-soft); }
 .top-note li{ padding:3px 0 3px 24px; position:relative; }
 .top-note li::before{ content:"✓"; position:absolute; left:2px; color:var(--olive); font-weight:600; }

@@ -41,3 +41,33 @@
   p.querySelector('.rec-chiudi').addEventListener('click',function(){ p.close(); });
   p.addEventListener('click',function(e){ if(e.target===p) p.close(); });
 })();
+
+/* Date in alto: compilano il messaggio WhatsApp. Sono facoltative; senza JavaScript il pulsante funziona lo stesso. */
+(function(){
+  var wa=document.querySelector('.top-wa'), a=document.getElementById('top-arrivo'), p=document.getElementById('top-partenza'),
+      o=document.getElementById('top-ospiti'), err=document.querySelector('.top-date-errore');
+  if(!wa||!a) return;
+  var base=wa.href, lang=document.documentElement.lang.slice(0,2);
+  function iso(d){ return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2); }
+  function giorno(v,piu){ var x=v.split('-'); return new Date(+x[0],x[1]-1,+x[2]+(piu||0)); }
+  function testo(v){ return giorno(v).toLocaleDateString(lang==='en'?'en-GB':lang,{day:'numeric',month:'long',year:'numeric'}); }
+  function nome(el){ return el.parentNode.firstChild.textContent.trim(); }
+  function valide(){ return !(a.value&&p.value&&p.value<=a.value); }
+  function aggiorna(){
+    a.min=iso(new Date());
+    p.min=iso(giorno(a.value||a.min,1));
+    var m='';
+    if(a.value) m+='\n'+nome(a)+': '+testo(a.value);
+    if(p.value) m+='\n'+nome(p)+': '+testo(p.value);
+    if(m) m+='\n'+nome(o)+': '+o.value;
+    wa.href=base+encodeURIComponent(m);
+    if(valide()) err.hidden=true;
+  }
+  [a,p,o].forEach(function(el){ el.addEventListener('change',aggiorna); });
+  window.addEventListener('pageshow',aggiorna);
+  wa.addEventListener('click',function(e){
+    aggiorna();
+    if(!valide()){ e.preventDefault(); e.stopImmediatePropagation(); err.hidden=false; p.focus(); }
+  });
+  aggiorna();
+})();
