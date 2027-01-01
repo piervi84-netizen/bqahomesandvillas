@@ -455,15 +455,27 @@ footer .footer-logo{ height:36px; width:auto; margin:0 auto 14px; border-radius:
 }
 .points li{ overflow-wrap:anywhere; hyphens:auto; }
 
-/* ---------- Solo pagina Trastevere: testi leggibili e area di tocco ---------- */
-.pagina-trastevere .avail-form-row input{ font-size:1rem; }
-.pagina-trastevere .avail-form-row label,
-.pagina-trastevere .top-date label{ font-size:.82rem; }
+/* ---------- Tutto il sito: testi leggibili e area di tocco ---------- */
+.btn{ max-width:100%; overflow-wrap:anywhere; }
+.avail-form-row input{ font-size:1rem; }
+.avail-form-row label,
+.top-date label,
+.lang-btn,
+.pay-badges span,
+.keytag .specs span{ font-size:.82rem; }
 @media (max-width:760px){
-  .pagina-trastevere .avail-form-row input,
-  .pagina-trastevere .btn{ min-height:44px; }
-  .pagina-trastevere .brand,
-  .pagina-trastevere .top-voto{ min-height:44px; display:inline-flex; align-items:center; }
-  .pagina-trastevere .top-voto{ gap:.3em; }
-  .pagina-trastevere .lang-btn{ min-width:44px; min-height:44px; }
+  .avail-form-row input,
+  .btn{ min-height:44px; }
+  .brand,
+  .top-voto{ min-height:44px; display:inline-flex; align-items:center; }
+  .top-voto{ gap:.3em; }
+  .lang-btn{ min-width:44px; min-height:44px; }
+  .map-card .map-btn,
+  .avail-card .avail-btn{ min-height:44px; display:flex; align-items:center; justify-content:center; }
+  /* menu: voci alte 44 px; i margini negativi allargano il tocco senza spostare il testo */
+  .nav{ padding:10px 24px; gap:6px 18px; }
+  .nav-right{ gap:6px 24px; }
+  .nav-links{ flex-wrap:wrap; gap:0 28px; }
+  .nav-links a,
+  .js-nav .nav-links a{ display:inline-block; padding:10px 8px; margin:0 -8px; }
 }

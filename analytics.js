@@ -54,7 +54,7 @@
     /* Basso e su una riga; se c'e' la barra "Prenota Diretto" sta sopra la barra */
     var bar = document.getElementById('mobile-book-cta');
     var sotto = bar && bar.offsetHeight ? bar.offsetHeight + 8 : 10;
-    var btn = 'min-height:40px;padding:0 12px;border-radius:6px;cursor:pointer;font:600 13px system-ui,sans-serif;';
+    var btn = 'min-height:44px;padding:0 12px;border-radius:6px;cursor:pointer;font:600 13px system-ui,sans-serif;';
     d.style.cssText = 'position:fixed;left:10px;right:10px;bottom:' + sotto + 'px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:#222;border:1px solid #ddd;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:8px 10px;font:12.5px/1.35 system-ui,sans-serif;display:flex;align-items:center;gap:10px;';
     d.innerHTML = '<p style="margin:0;flex:1 1 auto">' + T.text + '</p><div style="display:flex;gap:6px;flex:0 0 auto"><button type="button" data-c="no" style="' + btn + 'border:1px solid #222;background:#fff;color:#222">' + T.no + '</button><button type="button" data-c="yes" style="' + btn + 'border:1px solid #222;background:#222;color:#fff">' + T.yes + '</button></div>';
     d.addEventListener('click', function (e) {
