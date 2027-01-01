@@ -507,6 +507,14 @@ footer .footer-logo{ height:36px; width:auto; margin:0 auto 14px; border-radius:
 .top-date input::-webkit-date-and-time-value{ text-align:left; }
 .top-date input::-webkit-calendar-picker-indicator{ margin-left:0; }
 .top-date select{ min-width:62px; }
+@media (max-width:480px){ /* telefoni stretti: senza icona la data si legge intera e si tocca tutto il campo */
+  .top-date input{ position:relative; }
+  .top-date input::-webkit-calendar-picker-indicator{ position:absolute; inset:0; width:auto; height:auto; opacity:0; }
+}
+@media (max-width:349px){
+  .top-date{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+  .top-date label:nth-of-type(3){ grid-column:1/-1; }
+}
 .top-date-errore{ grid-column:1/-1; margin:0; font-size:.88rem; color:var(--terracotta); }
 .top-note{ list-style:none; margin:0; padding:0; font-size:.93rem; color:var(--ink-soft); }
 .top-note li{ padding:3px 0 3px 24px; position:relative; }

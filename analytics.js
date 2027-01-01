@@ -77,7 +77,8 @@
     function libero() {
       if (!wa) return true;
       var r = wa.getBoundingClientRect();
-      return r.bottom < innerHeight - 130 || r.top > innerHeight;
+      var su = (document.querySelector('.top-date') || wa).getBoundingClientRect().top; /* non coprire nemmeno le date */
+      return r.bottom < innerHeight - 130 || su > innerHeight;
     }
     if (libero()) return banner();
     function prova() {
