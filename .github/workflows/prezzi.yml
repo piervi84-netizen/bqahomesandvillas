@@ -10,14 +10,20 @@ jobs:
   prezzi:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      CHIAVE: ${{ secrets.PRICELABS_API_KEY != '' }}
     steps:
+      # Finché la chiave non c'è non fa niente, senza segnalare errori.
       - uses: actions/checkout@v6
+        if: env.CHIAVE == 'true'
       - name: Legge i prezzi da PriceLabs
+        if: env.CHIAVE == 'true'
         env:
           PRICELABS_API_KEY: ${{ secrets.PRICELABS_API_KEY }}
         run: node .github/scripts/prezzi.mjs /tmp/trastevere.json
       # Ramo a parte, sempre con un solo commit: il sito (main) non viene toccato.
       - name: Pubblica il file dei prezzi sul ramo "prezzi"
+        if: env.CHIAVE == 'true'
         run: |
           git checkout -q --orphan prezzi
           git rm -rfq --cached .
