@@ -1,0 +1,27 @@
+name: Prezzi di Trastevere
+on:
+  schedule:
+    - cron: '17 */4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: prezzi
+jobs:
+  prezzi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - name: Legge i prezzi da PriceLabs
+        env:
+          PRICELABS_API_KEY: ${{ secrets.PRICELABS_API_KEY }}
+        run: node .github/scripts/prezzi.mjs /tmp/trastevere.json
+      # Ramo a parte, sempre con un solo commit: il sito (main) non viene toccato.
+      - name: Pubblica il file dei prezzi sul ramo "prezzi"
+        run: |
+          git checkout -q --orphan prezzi
+          git rm -rfq --cached .
+          cp /tmp/trastevere.json trastevere.json
+          git add -f trastevere.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Prezzi aggiornati"
+          git push -qf origin prezzi
