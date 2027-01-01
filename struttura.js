@@ -63,6 +63,13 @@
     wa.href=base+encodeURIComponent(m);
     if(valide()) err.hidden=true;
   }
+  /* dalle guide evento: #date=2027-03-12,2027-03-14 compila le date, se non sono passate */
+  function daGuida(){
+    var d=/^#date=(\d{4}-\d{2}-\d{2}),(\d{4}-\d{2}-\d{2})$/.exec(location.hash);
+    if(!d||d[1]<iso(new Date())||d[2]<=d[1]) return;
+    a.value=d[1]; p.value=d[2]; aggiorna();
+    a.closest('.top-date').scrollIntoView({block:'center'});
+  }
   [a,p,o].forEach(function(el){ el.addEventListener('change',aggiorna); });
   window.addEventListener('pageshow',aggiorna);
   wa.addEventListener('click',function(e){
@@ -70,4 +77,6 @@
     if(!valide()){ e.preventDefault(); e.stopImmediatePropagation(); err.hidden=false; p.focus(); }
   });
   aggiorna();
+  daGuida();
+  window.addEventListener('hashchange',daGuida);
 })();
