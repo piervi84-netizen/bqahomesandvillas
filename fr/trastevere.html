@@ -128,18 +128,6 @@
   </div>
   <div class="top-azione">
     <a class="top-voto" href="#recensioni"><span aria-hidden="true">★</span> <strong>4,84/5</strong> sur 32 avis Airbnb</a>
-    <div class="top-carosello" role="group" aria-label="Avis des voyageurs">
-      <button type="button" class="car-freccia" data-dir="-1" aria-label="Avis précédent" disabled>&#8249;</button>
-      <ul class="car-lista" tabindex="0" aria-label="Avis, faites défiler pour les lire">
-        <li aria-label="Avis 1 sur 4"><blockquote>« Appartement confortable, propre, avec des lits confortables. Excellent emplacement aussi. » <cite>Cesarini, Booking.com, 10/10, octobre 2026 (traduit de l'italien)</cite></blockquote></li>
-        <li aria-label="Avis 2 sur 4"><blockquote>« Il y avait tout ce dont je pouvais avoir besoin et c'était d'une propreté impeccable. » <cite>Hannah, Booking.com, 10/10, septembre 2026 (traduit de l'anglais)</cite></blockquote></li>
-        <li aria-label="Avis 3 sur 4"><blockquote>« À deux pas du Ponte Cestio et près des meilleurs restaurants de Trastevere… » <cite>Roberto, Booking.com, 10/10, décembre 2025 (traduit de l'italien)</cite></blockquote></li>
-        <li aria-label="Avis 4 sur 4"><blockquote>« Excellent emplacement, authentique bâtiment historique italien, une vraie expérience italienne. » <cite>Bradley, Booking.com, 10/10, septembre 2026 (traduit de l'anglais)</cite></blockquote></li>
-      </ul>
-      <button type="button" class="car-freccia" data-dir="1" aria-label="Avis suivant">&#8250;</button>
-      <span class="sr-only" aria-live="polite"></span>
-    </div>
-    <button type="button" class="rec-apri" aria-haspopup="dialog">Lire les avis</button>
     <div class="top-date" role="group" aria-label="Choisissez vos dates, si vous les connaissez">
       <label>Arrivée<input type="date" id="top-arrivo"></label>
       <label>Départ<input type="date" id="top-partenza"></label>
@@ -244,70 +232,18 @@
 </section>
 
 <section class="section alt reviews-section" id="recensioni">
-  <h2>Ce que disent nos hôtes</h2>
-  <p class="lede">Avis réels sur Airbnb et Booking.com</p>
-
-  <div class="reviews-score">
-    <div class="reviews-score-main">
-      <div class="reviews-score-value"><span>4.84</span><span class="reviews-score-outof">/5</span></div>
-      <div class="reviews-score-badge">Coup de cœur voyageurs</div>
-      <div class="reviews-score-count">sur la base de 32 avis (Airbnb)</div>
-    </div>
-    <div class="reviews-cat-grid">
-      <div class="reviews-cat">
-        <span class="reviews-cat-value">4.9</span>
-        <span class="reviews-cat-label">Propreté</span>
-      </div>
-      <div class="reviews-cat">
-        <span class="reviews-cat-value">4.9</span>
-        <span class="reviews-cat-label">Exactitude</span>
-      </div>
-      <div class="reviews-cat">
-        <span class="reviews-cat-value">5.0</span>
-        <span class="reviews-cat-label">Arrivée</span>
-      </div>
-      <div class="reviews-cat">
-        <span class="reviews-cat-value">5.0</span>
-        <span class="reviews-cat-label">Communication</span>
-      </div>
-      <div class="reviews-cat">
-        <span class="reviews-cat-value">5.0</span>
-        <span class="reviews-cat-label">Emplacement</span>
-      </div>
-      <div class="reviews-cat">
-        <span class="reviews-cat-value">4.7</span>
-        <span class="reviews-cat-label">Rapport qualité-prix</span>
-      </div>
-    </div>
+  <h2>Ce que nos hôtes apprécient</h2>
+  <div class="voti">
+    <div><strong>4,84<small>/5</small></strong><span>32 avis Airbnb</span></div>
+    <div><strong>8,3<small>/10</small></strong><span>65 avis Booking.com</span></div>
   </div>
-
-  <div class="reviews-grid">
-    <button type="button" class="review-card" id="review-simona">
-      <span class="review-quote">« L'emplacement, la propreté et le côté pratique. »</span>
-      <span class="review-meta">Simona · Booking.com · 10/10 · juillet 2024 · Traduit de l'italien</span>
-      <span class="review-full" hidden>Simona a séjourné 2 nuits avec son groupe en juillet 2024 et a donné la note maximale. Elle a souligné l'emplacement, la propreté de l'appartement et son côté pratique dans l'ensemble, sans rien de négatif à signaler.</span>
-    </button>
-    <button type="button" class="review-card" id="review-roberto">
-      <span class="review-quote">« À deux pas du Ponte Cestio et près des meilleurs restaurants de Trastevere… »</span>
-      <span class="review-meta">Roberto · Booking.com · 10/10 · décembre 2025 · Traduit de l'italien</span>
-      <span class="review-full" hidden>Roberto, en voyage seul pour une nuit en décembre 2025, explique avoir pu visiter les plus beaux endroits du centre historique de Rome simplement à pied, grâce à l'emplacement du logement. Il a aussi apprécié le confort de la chambre, décrivant le lit comme très confortable, pour une expérience globalement très positive.</span>
-    </button>
-    <button type="button" class="review-card" id="review-robyn">
-      <span class="review-quote">« Guido a été très réactif. Excellent emplacement pour explorer Trastevere et la vieille ville à pied. »</span>
-      <span class="review-meta">Robyn · Booking.com · Australie · 8/10 · octobre 2024 · Traduit de l'anglais</span>
-      <span class="review-full" hidden>Robyn décrit l'appartement comme plein de charme et spacieux, avec une table confortable pour manger ou travailler. Elle précise qu'il est au deuxième étage sans ascenseur, à savoir si l'on voyage avec de gros bagages, et que le lit double, sans être immense, est confortable. Elle mentionne aussi un peu de bruit, mais voit l'emplacement en retrait de la rue principale comme un atout.</span>
-    </button>
-    <button type="button" class="review-card" id="review-anton">
-      <span class="review-quote">« Superbe appartement dans le centre de Rome ! A proximité de tout et très bien équipé. »</span>
-      <span class="review-meta">Anton · Airbnb · France · août 2026</span>
-      <span class="review-full" hidden>Anton, hôte venu de France, décrit le logement comme un magnifique appartement au cœur de Rome, bien équipé et proche de tout. Il a salué la serviabilité de Guido, qu'il juge très aimable et facile à joindre, et recommande le logement sans réserve.</span>
-    </button>
-    <button type="button" class="review-card" id="review-rebecca">
-      <span class="review-quote">« L'appartement […] a tous les équipements essentiels et donnait l'impression d'un authentique appartement romain. »</span>
-      <span class="review-meta">Rebecca · Airbnb · San Francisco, Californie · octobre 2023 · Traduit de l'anglais</span>
-      <span class="review-full" hidden>Rebecca, en visite depuis San Francisco, a apprécié la proximité des restaurants et des bars de Trastevere et recommande de visiter la Chiesa di San Francesco a Ripa, à seulement deux pâtés de maisons, avec une impressionnante sculpture du Bernin. Elle note que la plupart des grands sites de Rome étaient à 15-30 minutes à pied, et que la proximité du Tibre se prête à d'agréables promenades du soir le long du fleuve. Sans être immense, l'appartement lui a semblé authentiquement romain, avec toutes les commodités essentielles.</span>
-    </button>
-  </div>
+  <ul class="temi">
+    <li><span>Emplacement</span><span>5,0</span><i style="width:100%" aria-hidden="true"></i></li>
+    <li><span>Arrivée</span><span>5,0</span><i style="width:100%" aria-hidden="true"></i></li>
+    <li><span>Communication</span><span>5,0</span><i style="width:100%" aria-hidden="true"></i></li>
+    <li><span>Propreté</span><span>4,9</span><i style="width:98%" aria-hidden="true"></i></li>
+  </ul>
+  <p class="voti-nota">Sélection des notes de 1 à 5 données par les hôtes sur Airbnb</p>
 </section>
 
 <section class="section why-direct">
@@ -448,14 +384,6 @@
   <div class="lightbox-counter" id="lightbox-counter" aria-live="polite"></div>
 </div>
 
-<div class="review-modal" id="review-modal" aria-hidden="true">
-  <div class="review-modal-backdrop" data-review-close></div>
-  <div class="review-modal-box" role="dialog" aria-modal="true" aria-labelledby="review-modal-meta" aria-describedby="review-modal-text">
-    <button type="button" class="review-modal-close" data-review-close aria-label="Fermer">&times;</button>
-    <p class="review-modal-meta" id="review-modal-meta"></p>
-    <p class="review-modal-text" id="review-modal-text"></p>
-  </div>
-</div>
 
 <div class="cross-links">
   <p>Découvrez aussi nos autres logements : <a href="/fr/flaminio.html">BQA Fracassini Rooms Rome-Flaminio</a> · <a href="/en/masseriola.html">BQA La Masseriola Private Pool Villa-Trullo</a></p>
@@ -569,52 +497,6 @@
 </script>
 <script>
 (function(){
-  var modal = document.getElementById("review-modal");
-  var modalBox = modal.querySelector(".review-modal-box");
-  var modalMeta = document.getElementById("review-modal-meta");
-  var modalText = document.getElementById("review-modal-text");
-
-  function openReview(card){
-    modalMeta.textContent = card.querySelector(".review-meta").textContent;
-    modalText.textContent = card.querySelector(".review-full").textContent;
-    modal.classList.add("open");
-    modal.setAttribute("aria-hidden", "false");
-    document.body.style.overflow = "hidden";
-    window.BQA_openModalA11y(modalBox);
-    window.BQA_setBackgroundInert(modal, true);
-  }
-  function closeReview(){
-    modal.classList.remove("open");
-    modal.setAttribute("aria-hidden", "true");
-    document.body.style.overflow = "";
-    window.BQA_setBackgroundInert(modal, false);
-    window.BQA_closeModalA11y();
-  }
-
-  document.querySelectorAll(".review-card").forEach(function(card){
-    card.addEventListener("click", function(){ openReview(card); });
-  });
-  modal.querySelectorAll("[data-review-close]").forEach(function(el){ el.addEventListener("click", closeReview); });
-  document.addEventListener("keydown", function(e){
-    if(!modal.classList.contains("open")) return;
-    if(e.key === "Escape") closeReview();
-    window.BQA_trapFocusKeydown(e, modalBox);
-  });
-
-  document.addEventListener("DOMContentLoaded", function(){
-    var hash = window.location.hash;
-    if (hash && hash.indexOf("#review-") === 0) {
-      var target = document.querySelector(hash);
-      if (target && target.classList.contains("review-card")) {
-        target.scrollIntoView({ behavior: "smooth", block: "center" });
-        setTimeout(function(){ openReview(target); }, 400);
-      }
-    }
-  });
-})();
-</script>
-<script>
-(function(){
   var form = document.getElementById("bqa-wa-form");
   var checkin = document.getElementById("wa-checkin");
   var checkout = document.getElementById("wa-checkout");
@@ -642,26 +524,6 @@
 })();
 </script>
 
-<dialog class="rec-pannello" aria-labelledby="rec-titolo">
-  <div class="rec-testa">
-    <h2 id="rec-titolo">Avis des voyageurs</h2>
-    <button type="button" class="rec-chiudi" aria-label="Fermer">&times;</button>
-  </div>
-  <div class="rec-corpo">
-    <p class="rec-voto"><strong>4,84/5</strong> sur 32 avis Airbnb · <strong>8,3/10</strong> sur 65 avis Booking.com</p>
-    <ul>
-      <li><blockquote>« Appartement confortable, propre, avec des lits confortables. Excellent emplacement aussi. » <cite>Cesarini, Booking.com, 10/10, octobre 2026 (traduit de l'italien)</cite></blockquote></li>
-      <li><blockquote>« C'est un bel appartement romain classique dans un quartier charmant. Il y avait tout ce dont je pouvais avoir besoin et c'était d'une propreté impeccable. J'ai adoré l'emplacement (je suis allée littéralement partout à pied) et j'ai apprécié d'avoir en Guido un hôte aussi généreux et réactif : merci pour les gentils cadeaux de bienvenue :) » <cite>Hannah, Booking.com, 10/10, septembre 2026 (traduit de l'anglais)</cite></blockquote></li>
-      <li><blockquote>« À deux pas du Ponte Cestio et près des meilleurs restaurants de Trastevere, j'ai pu visiter les plus belles parties du centre historique rien qu'en marchant. La chambre était belle, avec un lit très confortable, une expérience très positive ! » <cite>Roberto, Booking.com, 10/10, décembre 2025 (traduit de l'italien)</cite></blockquote></li>
-      <li><blockquote>« Excellent emplacement, authentique bâtiment historique italien, une vraie expérience italienne. Deux télévisions modernes avec Netflix, canapé et lit confortables, cuisine complète, quelques bons livres à lire. » <cite>Bradley, Booking.com, 10/10, septembre 2026 (traduit de l'anglais)</cite></blockquote></li>
-      <li><blockquote>« Excellent emplacement pour Trastevere. Appartement spacieux, calme et propre. » <cite>Michele, Booking.com, 8/10, mai 2026 (traduit de l'italien)</cite></blockquote></li>
-      <li><blockquote>« Charmant appartement dans un excellent emplacement, très calme, au centre de Trastevere. Il y a tout ce qu'il faut ! » <cite>Martine, Booking.com, 9/10, avril 2026 (traduit de l'allemand)</cite></blockquote></li>
-      <li><blockquote>« Ce bel appartement était situé au cœur de Trastevere. À moins de 5 minutes à pied de nombreux restaurants romains formidables. La propreté de l'appartement était d'un niveau exceptionnel et je recommande vivement cet appartement à tous ceux qui voyagent à Rome. […] C'était une expérience 10/10. » <cite>Emmett, Booking.com, 10/10, février 2026 (traduit de l'anglais)</cite></blockquote></li>
-      <li><blockquote>« Je suis tombée amoureuse de tout, l'appartement est super spacieux et chaleureux. […] L'emplacement à Trastevere est imbattable, à une rue de l'entrée des petites rues pavées […]. Ce fut un séjour génial !! » <cite>Patricia, Booking.com, 10/10, septembre 2025 (traduit de l'espagnol)</cite></blockquote></li>
-    </ul>
-    <p class="rec-fonti">Voici une sélection. Vous les trouverez tous sur <a href="https://www.booking.com/hotel/it/bqa-boutique-apartment-in-trastevere.html" target="_blank" rel="noopener">Booking.com</a> et <a href="https://www.airbnb.it/h/bqa-san-crisogono-trastevere-roma" target="_blank" rel="noopener">Airbnb</a>.</p>
-  </div>
-</dialog>
 <script src="/struttura.js"></script>
 <script src="/analytics.js" defer></script>
 </body>

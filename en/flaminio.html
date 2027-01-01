@@ -130,18 +130,6 @@
     </picture>
   </div>
   <div class="top-azione">
-    <div class="top-carosello" role="group" aria-label="Guest reviews">
-      <button type="button" class="car-freccia" data-dir="-1" aria-label="Previous review" disabled>&#8249;</button>
-      <ul class="car-lista" tabindex="0" aria-label="Reviews, scroll to read them">
-        <li aria-label="Review 1 of 4"><blockquote>“We had a great time. Clean and comfortable room, perfect location for getting around the city.” <cite>Andrea, Booking.com, 10/10, March 2025 (translated from Italian)</cite></blockquote></li>
-        <li aria-label="Review 2 of 4"><blockquote>“Great location to attend rugby game at Stadium Olimpia” <cite>Lorna, Booking.com, 9/10, March 2025</cite></blockquote></li>
-        <li aria-label="Review 3 of 4"><blockquote>“The room had everything I needed and the stay was excellent.” <cite>Roberto, Booking.com, 10/10, November 2024 (translated from Italian)</cite></blockquote></li>
-        <li aria-label="Review 4 of 4"><blockquote>“The room is clean and in perfect condition, just as described. The location is ideal, well connected to the centre…” <cite>Stefania, Booking.com, 10/10, November 2024 (translated from Italian)</cite></blockquote></li>
-      </ul>
-      <button type="button" class="car-freccia" data-dir="1" aria-label="Next review">&#8250;</button>
-      <span class="sr-only" aria-live="polite"></span>
-    </div>
-    <button type="button" class="rec-apri" aria-haspopup="dialog">Read the reviews</button>
     <div class="top-date" role="group" aria-label="Choose your dates, if you know them">
       <label>Check-in<input type="date" id="top-arrivo"></label>
       <label>Check-out<input type="date" id="top-partenza"></label>
@@ -235,70 +223,17 @@
 </section>
 
 <section class="section alt reviews-section" id="recensioni">
-  <h2>What our guests say</h2>
-  <p class="lede">Real reviews from Booking.com</p>
-
-  <div class="reviews-score">
-    <div class="reviews-cat-grid">
-      <div class="reviews-cat">
-        <span class="reviews-cat-value">9.0</span>
-        <span class="reviews-cat-label">Location</span>
-      </div>
-      <div class="reviews-cat">
-        <span class="reviews-cat-value">8.4</span>
-        <span class="reviews-cat-label">Staff</span>
-      </div>
-      <div class="reviews-cat">
-        <span class="reviews-cat-value">8.1</span>
-        <span class="reviews-cat-label">Comfort</span>
-      </div>
-      <div class="reviews-cat">
-        <span class="reviews-cat-value">8.0</span>
-        <span class="reviews-cat-label">Cleanliness</span>
-      </div>
-      <div class="reviews-cat">
-        <span class="reviews-cat-value">7.4</span>
-        <span class="reviews-cat-label">Services</span>
-      </div>
-      <div class="reviews-cat">
-        <span class="reviews-cat-value">6.8</span>
-        <span class="reviews-cat-label">Value for money</span>
-      </div>
-    </div>
-    <div class="reviews-score-main">
-      <div class="reviews-score-value"><span>7.7</span><span class="reviews-score-outof">/10</span></div>
-      <div class="reviews-score-badge">Good</div>
-      <div class="reviews-score-count">based on 14 reviews</div>
-    </div>
+  <h2>What guests appreciate</h2>
+  <div class="voti">
+    <div><strong>7.7<small>/10</small></strong><span>14 Booking.com reviews</span></div>
   </div>
-
-  <div class="reviews-grid">
-    <button type="button" class="review-card" id="review-andrea">
-      <span class="review-quote">"We had a great time. Clean and comfortable room, perfect location for getting around the city."</span>
-      <span class="review-meta">Andrea · Booking.com · 10/10 · March 2025 · Translated from Italian</span>
-      <span class="review-full" hidden>Andrea stayed one night as a couple in March 2025 and gave the top score. He described a very positive experience, with a clean and comfortable room and an ideal location for exploring the city, also appreciating how simple the check-in was.</span>
-    </button>
-    <button type="button" class="review-card" id="review-roberto-f">
-      <span class="review-quote">"The room had everything I needed and the stay was excellent."</span>
-      <span class="review-meta">Roberto · Booking.com · 10/10 · November 2024 · Translated from Italian</span>
-      <span class="review-full" hidden>Roberto, traveling solo in November 2024, found the room equipped with everything he needed, with a bed he described as incredibly comfortable and furnishings that were new and carefully finished. He also praised the bathroom, spacious and practical, with a large and functional shower, saying he would return as soon as he had the chance.</span>
-    </button>
-    <button type="button" class="review-card" id="review-stefania">
-      <span class="review-quote">"The room is clean and in perfect condition, just as described. The location is ideal, well connected to the centre…"</span>
-      <span class="review-meta">Stefania · Booking.com · 10/10 · November 2024 · Translated from Italian</span>
-      <span class="review-full" hidden>Stefania says she had some doubts when booking, since it was a new property with only one previous review focused on cleanliness. She contacted Guido, the host, who was very professional and helpful, reassuring her about the attention paid to cleanliness. On arrival, she confirmed everything matched what was promised: a clean room in perfect condition, an ideal location well connected to the center, just 10 minutes from Piazza del Popolo. She highly recommends the property for its service, connections, and communication with the host.</span>
-    </button>
-    <button type="button" class="review-card" id="review-cristina">
-      <span class="review-quote">"Very clean, extremely comfortable mattresses, air conditioning, quiet building."</span>
-      <span class="review-meta">Cristina · Booking.com · 7/10 · June 2025 · Translated from Italian</span>
-      <span class="review-full" hidden>Cristina stayed one night with her family in June 2025, for an Einaudi concert at the Auditorium Parco della Musica. She found the property in a very convenient location, a 10-minute walk from the park and 30 minutes by bus from Termini Station, with a bedroom, bathroom, and kitchen available in a 1960s apartment. She appreciated the very clean space, extremely comfortable mattresses, air conditioning, and quiet building, only suggesting a few small details about towels and bathroom products that could make a difference.</span>
-    </button>
-    <button type="button" class="review-card" id="review-lorna">
-      <span class="review-quote">"Great location to attend rugby game at Stadium Olimpia"</span>
-      <span class="review-meta">Lorna · Booking.com · United Kingdom · 9/10 · March 2025</span>
-      <span class="review-full" hidden>Lorna, a guest from the United Kingdom, stayed 2 nights with her family in March 2025 to attend a rugby game at Stadio Olimpico. She appreciated the good location and thoughtfully provided facilities, in a clean apartment with bedroom, bathroom, and kitchen.</span>
-    </button>
-  </div>
+  <ul class="temi">
+    <li><span>Location</span><span>9.0</span><i style="width:90%" aria-hidden="true"></i></li>
+    <li><span>Staff</span><span>8.4</span><i style="width:84%" aria-hidden="true"></i></li>
+    <li><span>Comfort</span><span>8.1</span><i style="width:81%" aria-hidden="true"></i></li>
+    <li><span>Cleanliness</span><span>8.0</span><i style="width:80%" aria-hidden="true"></i></li>
+  </ul>
+  <p class="voti-nota">A selection of guest scores from 1 to 10 on Booking.com</p>
 </section>
 
 <section class="section why-direct">
@@ -414,14 +349,6 @@
   <div class="lightbox-counter" id="lightbox-counter" aria-live="polite"></div>
 </div>
 
-<div class="review-modal" id="review-modal" aria-hidden="true">
-  <div class="review-modal-backdrop" data-review-close></div>
-  <div class="review-modal-box" role="dialog" aria-modal="true" aria-labelledby="review-modal-meta" aria-describedby="review-modal-text">
-    <button type="button" class="review-modal-close" data-review-close aria-label="Close">&times;</button>
-    <p class="review-modal-meta" id="review-modal-meta"></p>
-    <p class="review-modal-text" id="review-modal-text"></p>
-  </div>
-</div>
 
 <div class="cross-links">
   <p>Discover our other properties too: <a href="/en/trastevere.html">BQA San Crisogono Apartments Rome-Trastevere</a> · <a href="/en/masseriola.html">BQA La Masseriola Private Pool Villa-Trullo</a></p>
@@ -533,71 +460,7 @@
   });
 })();
 </script>
-<script>
-(function(){
-  var modal = document.getElementById("review-modal");
-  var modalBox = modal.querySelector(".review-modal-box");
-  var modalMeta = document.getElementById("review-modal-meta");
-  var modalText = document.getElementById("review-modal-text");
 
-  function openReview(card){
-    modalMeta.textContent = card.querySelector(".review-meta").textContent;
-    modalText.textContent = card.querySelector(".review-full").textContent;
-    modal.classList.add("open");
-    modal.setAttribute("aria-hidden", "false");
-    document.body.style.overflow = "hidden";
-    window.BQA_openModalA11y(modalBox);
-    window.BQA_setBackgroundInert(modal, true);
-  }
-  function closeReview(){
-    modal.classList.remove("open");
-    modal.setAttribute("aria-hidden", "true");
-    document.body.style.overflow = "";
-    window.BQA_setBackgroundInert(modal, false);
-    window.BQA_closeModalA11y();
-  }
-
-  document.querySelectorAll(".review-card").forEach(function(card){
-    card.addEventListener("click", function(){ openReview(card); });
-  });
-  modal.querySelectorAll("[data-review-close]").forEach(function(el){ el.addEventListener("click", closeReview); });
-  document.addEventListener("keydown", function(e){
-    if(!modal.classList.contains("open")) return;
-    if(e.key === "Escape") closeReview();
-    window.BQA_trapFocusKeydown(e, modalBox);
-  });
-
-  document.addEventListener("DOMContentLoaded", function(){
-    var hash = window.location.hash;
-    if (hash && hash.indexOf("#review-") === 0) {
-      var target = document.querySelector(hash);
-      if (target && target.classList.contains("review-card")) {
-        target.scrollIntoView({ behavior: "smooth", block: "center" });
-        setTimeout(function(){ openReview(target); }, 400);
-      }
-    }
-  });
-})();
-</script>
-
-<dialog class="rec-pannello" aria-labelledby="rec-titolo">
-  <div class="rec-testa">
-    <h2 id="rec-titolo">Guest reviews</h2>
-    <button type="button" class="rec-chiudi" aria-label="Close">&times;</button>
-  </div>
-  <div class="rec-corpo">
-    <p class="rec-voto"><strong>7.7/10</strong> from 14 Booking.com reviews</p>
-    <ul>
-      <li><blockquote>“We had a great time. Clean and comfortable room, perfect location for getting around the city. Check-in was easy.” <cite>Andrea, Booking.com, 10/10, March 2025 (translated from Italian)</cite></blockquote></li>
-      <li><blockquote>“Great location to attend rugby game at Stadium Olimpia. Good location, facilities thoughtfully provided, clean.” <cite>Lorna, Booking.com, 9/10, March 2025</cite></blockquote></li>
-      <li><blockquote>“The room had everything I needed and the stay was excellent. The bed was incredibly comfortable and the furnishings all new, with attention to the smallest details. The bathroom was spacious and practical, with a large, functional shower. I will definitely come back as soon as I have the chance to return to Rome!” <cite>Roberto, Booking.com, 10/10, November 2024 (translated from Italian)</cite></blockquote></li>
-      <li><blockquote>“I stayed one night in Rome for the Einaudi concert at the Auditorium Parco della Musica. The property was in a very convenient location, 10 minutes on foot from the park and 30 minutes by bus from Termini station. Bedroom, bathroom and kitchen available in a 1960s apartment. Very clean, extremely comfortable mattresses, air conditioning, quiet building.” <cite>Cristina, Booking.com, 7/10, June 2025 (translated from Italian)</cite></blockquote></li>
-      <li><blockquote>“Spacious, clean. In the kitchen there were some packaged breakfast items, and there was soap in the bathroom. Excellent location for walking to the Stadio Olimpico. 4th floor with lift. Air conditioning.” <cite>Giulia, Booking.com, 7/10, July 2025 (translated from Italian)</cite></blockquote></li>
-      <li><blockquote>“[…] The room is clean and in perfect condition, just as described. The location is ideal, well connected to the centre […]. I highly recommend this property for the excellent service, the connections to the city centre, the communication with the host and the impeccable cleanliness.” <cite>Stefania, Booking.com, 10/10, November 2024 (translated from Italian)</cite></blockquote></li>
-    </ul>
-    <p class="rec-fonti">This is a selection. You can find them all on <a href="https://www.booking.com/hotel/it/bqa-boutique-rooms-rome-flaminio.it.html" target="_blank" rel="noopener">Booking.com</a>.</p>
-  </div>
-</dialog>
 <script src="/struttura.js"></script>
 <script src="/analytics.js" defer></script>
 </body>
