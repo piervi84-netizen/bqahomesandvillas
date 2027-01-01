@@ -454,3 +454,16 @@ footer .footer-logo{ height:36px; width:auto; margin:0 auto 14px; border-radius:
   .js-nav .brand{ font-size:1.15rem; }
 }
 .points li{ overflow-wrap:anywhere; hyphens:auto; }
+
+/* ---------- Solo pagina Trastevere: testi leggibili e area di tocco ---------- */
+.pagina-trastevere .avail-form-row input{ font-size:1rem; }
+.pagina-trastevere .avail-form-row label,
+.pagina-trastevere .top-date label{ font-size:.82rem; }
+@media (max-width:760px){
+  .pagina-trastevere .avail-form-row input,
+  .pagina-trastevere .btn{ min-height:44px; }
+  .pagina-trastevere .brand,
+  .pagina-trastevere .top-voto{ min-height:44px; display:inline-flex; align-items:center; }
+  .pagina-trastevere .top-voto{ gap:.3em; }
+  .pagina-trastevere .lang-btn{ min-width:44px; min-height:44px; }
+}
